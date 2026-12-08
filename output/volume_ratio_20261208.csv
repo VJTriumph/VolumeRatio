@@ -1,0 +1,746 @@
+Rank,Symbol,Company Name,Sector,Close,Pct Change,Today Volume,15D Avg Volume,Volume Ratio,Days of Data,Date
+1,AURIONPRO.NS,Aurionpro Solution Ltd.,Information Technology,,,11769247,95159,123.6798,16,2026-12-08
+2,ADANIPOWER.NS,Adani Power Ltd.,Power,,,1173446786,17720487,66.2198,16,2026-12-08
+3,ACI.NS,Archean Chemical Industries Ltd.,Chemicals,,,8550026,201736,42.3823,16,2026-12-08
+4,HSCL.NS,Himadri Speciality Chemical Ltd.,Chemicals,,,36989060,1007526,36.7128,16,2026-12-08
+5,LXCHEM.NS,Laxmi Organic Industries Ltd.,Chemicals,,,5122082,449311,11.3999,16,2026-12-08
+6,DATAPATTNS.NS,Data Patterns (India) Ltd.,Capital Goods,,,5031943,538605,9.3425,16,2026-12-08
+7,BHARATFORG.NS,Bharat Forge Ltd.,Automobile and Auto Components,,,11763888,1317653,8.9279,16,2026-12-08
+8,AARTIDRUGS.NS,Aarti Drugs Ltd.,Healthcare,,,2508766,329365,7.617,16,2026-12-08
+9,IFCI.NS,IFCI Ltd.,Financial Services,,,68550741,10139791,6.7606,16,2026-12-08
+10,PURVA.NS,Puravankara Ltd.,Realty,,,529151,97764,5.4125,16,2026-12-08
+11,NIACL.NS,The New India Assurance Company Ltd.,Financial Services,,,2584351,480459,5.3789,16,2026-12-08
+12,SRF.NS,SRF Ltd.,Chemicals,,,1247038,250142,4.9853,16,2026-12-08
+13,STARHEALTH.NS,Star Health and Allied Insurance Company Ltd.,Financial Services,,,1576374,373090,4.2252,16,2026-12-08
+14,CHAMBLFERT.NS,Chambal Fertilizers & Chemicals Ltd.,Chemicals,,,1305580,313181,4.1688,16,2026-12-08
+15,RATEGAIN.NS,Rategain Travel Technologies Ltd.,Information Technology,,,1518098,381171,3.9827,16,2026-12-08
+16,VAIBHAVGBL.NS,Vaibhav Global Ltd.,Consumer Durables,,,1174700,298076,3.9409,16,2026-12-08
+17,FORTIS.NS,Fortis Healthcare Ltd.,Healthcare,,,7333627,1864322,3.9337,16,2026-12-08
+18,FORCEMOT.NS,Force Motors Ltd.,Automobile and Auto Components,,,380332,101993,3.729,16,2026-12-08
+19,RELINFRA.NS,Reliance Infrastructure Ltd.,Power,,,1117068,302911,3.6878,16,2026-12-08
+20,BEML.NS,BEML Ltd.,Capital Goods,,,4291322,1180955,3.6338,16,2026-12-08
+21,RRKABEL.NS,R R Kabel Ltd.,Capital Goods,,,1596016,442850,3.604,16,2026-12-08
+22,PTCIL.NS,PTC Industries Ltd.,Capital Goods,,,85211,24176,3.5246,16,2026-12-08
+23,TI.NS,Tilaknagar Industries Ltd.,Fast Moving Consumer Goods,,,2657020,765529,3.4708,16,2026-12-08
+24,PNCINFRA.NS,PNC Infratech Ltd.,Construction,,,4246161,1246191,3.4073,16,2026-12-08
+25,WEBELSOLAR.NS,Websol Energy System Ltd.,Capital Goods,,,6585022,1950156,3.3767,16,2026-12-08
+26,CONCOR.NS,Container Corporation of India Ltd.,Services,,,3597372,1167764,3.0806,16,2026-12-08
+27,MANINFRA.NS,Man Infraconstruction Ltd.,Construction,,,1544690,539107,2.8653,16,2026-12-08
+28,VARROC.NS,Varroc Engineering Ltd.,Automobile and Auto Components,,,498377,174059,2.8633,16,2026-12-08
+29,SWANCORP.NS,Swan Corp Ltd.,Chemicals,,,5310896,1898719,2.7971,16,2026-12-08
+30,CROMPTON.NS,Crompton Greaves Consumer Electricals Ltd.,Consumer Durables,,,16319001,5909128,2.7617,16,2026-12-08
+31,3MINDIA.NS,3M India Ltd.,Diversified,,,8664,3152,2.7487,16,2026-12-08
+32,CLEAN.NS,Clean Science and Technology Ltd.,Chemicals,,,349834,130431,2.6821,16,2026-12-08
+33,BLACKBUCK.NS,Blackbuck Ltd.,Services,,,1113935,417064,2.6709,16,2026-12-08
+34,FLUOROCHEM.NS,Gujarat Fluorochemicals Ltd.,Chemicals,,,401991,151287,2.6571,16,2026-12-08
+35,BEL.NS,Bharat Electronics Ltd.,Capital Goods,,,28261322,10702002,2.6408,16,2026-12-08
+36,ASTRAZEN.NS,AstraZenca Pharma India Ltd.,Healthcare,,,42142,16586,2.5408,16,2026-12-08
+37,TECHM.NS,Tech Mahindra Ltd.,Information Technology,,,12080651,4772126,2.5315,16,2026-12-08
+38,LATENTVIEW.NS,Latent View Analytics Ltd.,Information Technology,,,1054849,417245,2.5281,16,2026-12-08
+39,PCBL.NS,PCBL Chemical Ltd.,Chemicals,,,1858041,739466,2.5127,16,2026-12-08
+40,TATAELXSI.NS,Tata Elxsi Ltd.,Information Technology,,,1152029,461389,2.4969,16,2026-12-08
+41,BAJAJHFL.NS,Bajaj Housing Finance Ltd.,Financial Services,,,5525385,2252634,2.4529,16,2026-12-08
+42,BECTORFOOD.NS,Mrs. Bectors Food Specialities Ltd.,Fast Moving Consumer Goods,,,2416047,1004673,2.4048,16,2026-12-08
+43,NUVAMA.NS,Nuvama Wealth Management Ltd.,Financial Services,,,577711,242764,2.3797,16,2026-12-08
+44,RALLIS.NS,Rallis India Ltd.,Chemicals,,,715250,305057,2.3446,16,2026-12-08
+45,ARVIND.NS,Arvind Ltd.,Textiles,,,961463,426313,2.2553,16,2026-12-08
+46,CHOLAFIN.NS,Cholamandalam Investment and Finance Company Ltd.,Financial Services,,,3297473,1494555,2.2063,16,2026-12-08
+47,DBL.NS,Dilip Buildcon Ltd.,Construction,,,957034,442413,2.1632,16,2026-12-08
+48,CEIGALL.NS,Ceigall India Ltd.,Construction,,,304913,142549,2.139,16,2026-12-08
+49,PCJEWELLER.NS,PC Jeweller Ltd.,Consumer Durables,,,605434405,284863066,2.1254,16,2026-12-08
+50,GRAVITA.NS,Gravita India Ltd.,Metals & Mining,,,251884,118731,2.1215,16,2026-12-08
+51,WAAREEENER.NS,Waaree Energies Ltd.,Capital Goods,,,1086423,515452,2.1077,16,2026-12-08
+52,AVALON.NS,Avalon Technologies Ltd.,Capital Goods,,,869695,412852,2.1066,16,2026-12-08
+53,GODREJPROP.NS,Godrej Properties Ltd.,Realty,,,1565043,749142,2.0891,16,2026-12-08
+54,AJANTPHARM.NS,Ajanta Pharmaceuticals Ltd.,Healthcare,,,168178,80854,2.08,16,2026-12-08
+55,AGI.NS,AGI Greenpac Ltd.,Capital Goods,,,120459,57969,2.078,16,2026-12-08
+56,ABLBL.NS,Aditya Birla Lifestyle Brands Ltd.,Consumer Services,,,2070343,1000907,2.0685,16,2026-12-08
+57,CARTRADE.NS,Cartrade Tech Ltd.,Consumer Services,,,459592,224964,2.043,16,2026-12-08
+58,IFBIND.NS,IFB Industries Ltd.,Consumer Durables,,,50227,24797,2.0255,16,2026-12-08
+59,KPITTECH.NS,KPIT Technologies Ltd.,Information Technology,,,3345883,1653922,2.023,16,2026-12-08
+60,INFY.NS,Infosys Ltd.,Information Technology,,,22320522,11097221,2.0114,16,2026-12-08
+61,FINCABLES.NS,Finolex Cables Ltd.,Capital Goods,,,1149502,579430,1.9838,16,2026-12-08
+62,JMFINANCIL.NS,JM Financial Ltd.,Financial Services,,,2573933,1309282,1.9659,16,2026-12-08
+63,TITAN.NS,Titan Company Ltd.,Consumer Durables,,,2112251,1102115,1.9165,16,2026-12-08
+64,BLUEJET.NS,Blue Jet Healthcare Ltd.,Healthcare,,,729130,383293,1.9023,16,2026-12-08
+65,GREENPANEL.NS,Greenpanel Industries Ltd.,Consumer Durables,,,264873,139989,1.8921,16,2026-12-08
+66,GVT&D.NS,GE Vernova T&D India Ltd.,Capital Goods,,,1195651,638021,1.874,16,2026-12-08
+67,JINDALSTEL.NS,Jindal Steel Ltd.,Metals & Mining,,,1596987,854785,1.8683,16,2026-12-08
+68,MAXESTATES.NS,Max Estates Ltd.,Realty,,,271441,145729,1.8626,16,2026-12-08
+69,ASAHIINDIA.NS,Asahi India Glass Ltd.,Automobile and Auto Components,,,305020,164073,1.8591,16,2026-12-08
+70,JUBLINGREA.NS,Jubilant Ingrevia Ltd.,Chemicals,,,328132,177310,1.8506,16,2026-12-08
+71,BANKINDIA.NS,Bank of India,Financial Services,,,27622397,14938623,1.8491,16,2026-12-08
+72,REDINGTON.NS,Redington Ltd.,Services,,,5350959,2916237,1.8349,16,2026-12-08
+73,HCLTECH.NS,HCL Technologies Ltd.,Information Technology,,,6377882,3555096,1.794,16,2026-12-08
+74,AFCONS.NS,Afcons Infrastructure Ltd.,Construction,,,12872324,7196562,1.7887,16,2026-12-08
+75,MAZDOCK.NS,Mazagoan Dock Shipbuilders Ltd.,Capital Goods,,,1446975,817182,1.7707,16,2026-12-08
+76,CYIENTDLM.NS,Cyient DLM Ltd.,Capital Goods,,,395888,227824,1.7377,16,2026-12-08
+77,LTM.NS,LTIMindtree Ltd.,Information Technology,,,736635,424052,1.7371,16,2026-12-08
+78,CYIENT.NS,Cyient Ltd.,Information Technology,,,1531945,886136,1.7288,16,2026-12-08
+79,MOIL.NS,MOIL Ltd.,Metals & Mining,,,988593,572655,1.7263,16,2026-12-08
+80,BAYERCROP.NS,Bayer Cropscience Ltd.,Chemicals,,,54311,31581,1.7197,16,2026-12-08
+81,ORIENTCEM.NS,Orient Cement Ltd.,Construction Materials,,,251978,146598,1.7188,16,2026-12-08
+82,GHCL.NS,GHCL Ltd.,Chemicals,,,406703,239723,1.6966,16,2026-12-08
+83,KEI.NS,KEI Industries Ltd.,Capital Goods,,,919361,542609,1.6943,16,2026-12-08
+84,ENTERO.NS,Entero Healthcare Solutions Ltd.,Consumer Services,,,236538,140161,1.6876,16,2026-12-08
+85,AETHER.NS,Aether Industries Ltd.,Chemicals,,,643764,383816,1.6773,16,2026-12-08
+86,BAJAJFINSV.NS,Bajaj Finserv Ltd.,Financial Services,,,2252689,1347104,1.6722,16,2026-12-08
+87,ATHERENERG.NS,Ather Energy Ltd.,Automobile and Auto Components,,,2937086,1759762,1.669,16,2026-12-08
+88,JYOTICNC.NS,Jyoti CNC Automation Ltd.,Capital Goods,,,937829,564118,1.6625,16,2026-12-08
+89,AARTIIND.NS,Aarti Industries Ltd.,Chemicals,,,820196,493935,1.6605,16,2026-12-08
+90,EMAMILTD.NS,Emami Ltd.,Fast Moving Consumer Goods,,,765786,463211,1.6532,16,2026-12-08
+91,AKUMS.NS,Akums Drugs and Pharmaceuticals Ltd.,Healthcare,,,586095,358188,1.6363,16,2026-12-08
+92,WOCKPHARMA.NS,Wockhardt Ltd.,Healthcare,,,2151512,1315481,1.6355,16,2026-12-08
+93,HEROMOTOCO.NS,Hero MotoCorp Ltd.,Automobile and Auto Components,,,1333352,821116,1.6238,16,2026-12-08
+94,VBL.NS,Varun Beverages Ltd.,Fast Moving Consumer Goods,,,6276464,3868276,1.6225,16,2026-12-08
+95,GABRIEL.NS,Gabriel India Ltd.,Automobile and Auto Components,,,516704,318896,1.6203,16,2026-12-08
+96,LLOYDSENT.NS,Lloyds Enterprises Ltd.,Metals & Mining,,,2485754,1546603,1.6072,16,2026-12-08
+97,ELECON.NS,Elecon Engineering Co. Ltd.,Capital Goods,,,560597,350720,1.5984,16,2026-12-08
+98,JAIBALAJI.NS,Jai Balaji Industries Ltd.,Metals & Mining,,,586962,370534,1.5841,16,2026-12-08
+99,SHREECEM.NS,Shree Cement Ltd.,Construction Materials,,,31468,19933,1.5787,16,2026-12-08
+100,SHARDAMOTR.NS,Sharda Motor Industries Ltd.,Automobile and Auto Components,,,454302,289172,1.571,16,2026-12-08
+101,ANURAS.NS,Anupam Rasayan India Ltd.,Chemicals,,,718048,461455,1.5561,16,2026-12-08
+102,BIOCON.NS,Biocon Ltd.,Healthcare,,,4201827,2725427,1.5417,16,2026-12-08
+103,NTPC.NS,NTPC Ltd.,Power,,,15775522,10278426,1.5348,16,2026-12-08
+104,SAFARI.NS,Safari Industries (India) Ltd.,Consumer Durables,,,164415,107760,1.5258,16,2026-12-08
+105,LT.NS,Larsen & Toubro Ltd.,Construction,,,2345802,1546227,1.5171,16,2026-12-08
+106,HINDPETRO.NS,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,,,5652382,3751794,1.5066,16,2026-12-08
+107,ARE&M.NS,Amara Raja Energy & Mobility Ltd.,Automobile and Auto Components,,,355970,236487,1.5052,16,2026-12-08
+108,OLAELEC.NS,Ola Electric Mobility Ltd.,Automobile and Auto Components,,,141304089,93972537,1.5037,16,2026-12-08
+109,UCOBANK.NS,UCO Bank,Financial Services,,,8039103,5347150,1.5034,16,2026-12-08
+110,KPIL.NS,Kalpataru Projects International Ltd.,Construction,,,198202,131905,1.5026,16,2026-12-08
+111,BHARTIHEXA.NS,Bharti Hexacom Ltd.,Telecommunication,,,237216,158447,1.4971,16,2026-12-08
+112,RELIANCE.NS,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,,,24614624,16462248,1.4952,16,2026-12-08
+113,SBICARD.NS,SBI Cards and Payment Services Ltd.,Financial Services,,,1483558,1000423,1.4829,16,2026-12-08
+114,GESHIP.NS,Great Eastern Shipping Co. Ltd.,Services,,,818811,554431,1.4768,16,2026-12-08
+115,MAHABANK.NS,Bank of Maharashtra,Financial Services,,,33881225,23005047,1.4728,16,2026-12-08
+116,SHARDACROP.NS,Sharda Cropchem Ltd.,Chemicals,,,159109,108137,1.4714,16,2026-12-08
+117,INDIAMART.NS,Indiamart Intermesh Ltd.,Consumer Services,,,98279,67615,1.4535,16,2026-12-08
+118,ZENSARTECH.NS,Zensar Technolgies Ltd.,Information Technology,,,952975,659253,1.4455,16,2026-12-08
+119,ADANIENT.NS,Adani Enterprises Ltd.,Metals & Mining,,,2315349,1610820,1.4374,16,2026-12-08
+120,AVANTIFEED.NS,Avanti Feeds Ltd.,Fast Moving Consumer Goods,,,389207,271279,1.4347,16,2026-12-08
+121,SOUTHBANK.NS,South Indian Bank Ltd.,Financial Services,,,21981226,15325260,1.4343,16,2026-12-08
+122,DBREALTY.NS,Valor Estate Ltd.,Consumer Services,,,1045625,732191,1.4281,16,2026-12-08
+123,SUPREMEIND.NS,Supreme Industries Ltd.,Capital Goods,,,229761,161167,1.4256,16,2026-12-08
+124,KNRCON.NS,KNR Constructions Ltd.,Construction,,,598430,420320,1.4237,16,2026-12-08
+125,TARC.NS,TARC Ltd.,Realty,,,956470,674585,1.4179,16,2026-12-08
+126,DYNAMATECH.NS,Dynamatic Technologies Ltd.,Capital Goods,,,18898,13332,1.4175,16,2026-12-08
+127,HINDUNILVR.NS,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,,,3315190,2359324,1.4051,16,2026-12-08
+128,NEULANDLAB.NS,Neuland Laboratories Ltd.,Healthcare,,,61462,43927,1.3992,16,2026-12-08
+129,RADICO.NS,Radico Khaitan Ltd,Fast Moving Consumer Goods,,,505141,362419,1.3938,16,2026-12-08
+130,GOKEX.NS,Gokaldas Exports Ltd.,Textiles,,,1215101,872089,1.3933,16,2026-12-08
+131,UPL.NS,UPL Ltd.,Chemicals,,,3459162,2498672,1.3844,16,2026-12-08
+132,QUESS.NS,Quess Corp Ltd.,Services,,,257939,187781,1.3736,16,2026-12-08
+133,ZYDUSLIFE.NS,Zydus Lifesciences Ltd.,Healthcare,,,1598197,1164712,1.3722,16,2026-12-08
+134,INTELLECT.NS,Intellect Design Arena Ltd.,Information Technology,,,2923359,2135135,1.3692,16,2026-12-08
+135,GLENMARK.NS,Glenmark Pharmaceuticals Ltd.,Healthcare,,,899509,657764,1.3675,16,2026-12-08
+136,ASIANPAINT.NS,Asian Paints Ltd.,Consumer Durables,,,1291435,949033,1.3608,16,2026-12-08
+137,DRREDDY.NS,Dr. Reddy's Laboratories Ltd.,Healthcare,,,2710055,2002819,1.3531,16,2026-12-08
+138,BIRLACORPN.NS,Birla Corporation Ltd.,Construction Materials,,,34360,25401,1.3527,16,2026-12-08
+139,SUDARSCHEM.NS,Sudarshan Chemical Industries Ltd.,Chemicals,,,235701,174537,1.3504,16,2026-12-08
+140,STYRENIX.NS,Styrenix Performance Materials Ltd.,Chemicals,,,26990,20030,1.3475,16,2026-12-08
+141,SHILPAMED.NS,Shilpa Medicare Ltd.,Healthcare,,,921873,686531,1.3428,16,2026-12-08
+142,ANANTRAJ.NS,Anant Raj Ltd.,Realty,,,1157734,880272,1.3152,16,2026-12-08
+143,HFCL.NS,HFCL Ltd.,Telecommunication,,,11932997,9098271,1.3116,16,2026-12-08
+144,IKS.NS,Inventurus Knowledge Solutions Ltd.,Information Technology,,,204545,156388,1.3079,16,2026-12-08
+145,HERITGFOOD.NS,Heritage Foods Ltd.,Fast Moving Consumer Goods,,,152787,117024,1.3056,16,2026-12-08
+146,SYNGENE.NS,Syngene International Ltd.,Healthcare,,,1185522,908103,1.3055,16,2026-12-08
+147,PARADEEP.NS,Paradeep Phosphates Ltd.,Chemicals,,,1369183,1053844,1.2992,16,2026-12-08
+148,DALBHARAT.NS,Dalmia Bharat Ltd.,Construction Materials,,,307511,237138,1.2968,16,2026-12-08
+149,SUNDRMFAST.NS,Sundram Fasteners Ltd.,Automobile and Auto Components,,,104939,81088,1.2941,16,2026-12-08
+150,GSFC.NS,Gujarat State Fertilizers & Chemicals Ltd.,Chemicals,,,623411,481916,1.2936,16,2026-12-08
+151,DEEPAKNTR.NS,Deepak Nitrite Ltd.,Chemicals,,,214072,165548,1.2931,16,2026-12-08
+152,CENTRALBK.NS,Central Bank of India,Financial Services,,,16797181,13044914,1.2876,16,2026-12-08
+153,IGIL.NS,International Gemmological Institute (India) Ltd.,Services,,,2257790,1754702,1.2867,16,2026-12-08
+154,PARKHOTELS.NS,Apeejay Surrendra Park Hotels Ltd.,Consumer Services,,,197988,156011,1.2691,16,2026-12-08
+155,VEDL.NS,Vedanta Ltd.,Metals & Mining,,,13329512,10504736,1.2689,16,2026-12-08
+156,DCAL.NS,Dishman Carbogen Amcis Ltd.,Healthcare,,,1351647,1066405,1.2675,16,2026-12-08
+157,GANESHHOU.NS,Ganesh Housing Ltd.,Realty,,,38306,30670,1.249,16,2026-12-08
+158,LALPATHLAB.NS,Dr. Lal Path Labs Ltd.,Healthcare,,,429178,344019,1.2475,16,2026-12-08
+159,THANGAMAYL.NS,Thangamayil Jewellery Ltd.,Consumer Durables,,,103500,83169,1.2445,16,2026-12-08
+160,JYOTHYLAB.NS,Jyothy Labs Ltd.,Fast Moving Consumer Goods,,,490377,395787,1.239,16,2026-12-08
+161,OBEROIRLTY.NS,Oberoi Realty Ltd.,Realty,,,715237,578876,1.2356,16,2026-12-08
+162,GRSE.NS,Garden Reach Shipbuilders & Engineers Ltd.,Capital Goods,,,500846,406009,1.2336,16,2026-12-08
+163,NFL.NS,National Fertilizers Ltd.,Chemicals,,,538256,437778,1.2295,16,2026-12-08
+164,TRIDENT.NS,Trident Ltd.,Textiles,,,6265860,5097713,1.2292,16,2026-12-08
+165,BOSCHLTD.NS,Bosch Ltd.,Automobile and Auto Components,,,58994,48155,1.2251,16,2026-12-08
+166,ANUP.NS,The Anup Engineering Ltd.,Capital Goods,,,100044,83021,1.205,16,2026-12-08
+167,POLYCAB.NS,Polycab India Ltd.,Capital Goods,,,601448,501174,1.2001,16,2026-12-08
+168,ZAGGLE.NS,Zaggle Prepaid Ocean Services Ltd.,Information Technology,,,2739348,2304757,1.1886,16,2026-12-08
+169,NETWORK18.NS,Network18 Media & Investments Ltd.,Media Entertainment & Publication,,,2355400,1996942,1.1795,16,2026-12-08
+170,AMBER.NS,Amber Enterprises India Ltd.,Consumer Durables,,,401639,340582,1.1793,16,2026-12-08
+171,NAVINFLUOR.NS,Navin Fluorine International Ltd.,Chemicals,,,245772,209500,1.1731,16,2026-12-08
+172,CANBK.NS,Canara Bank,Financial Services,,,33283095,28558331,1.1654,16,2026-12-08
+173,APARINDS.NS,Apar Industries Ltd.,Capital Goods,,,180648,155261,1.1635,16,2026-12-08
+174,DIXON.NS,Dixon Technologies (India) Ltd.,Consumer Durables,,,416625,358112,1.1634,16,2026-12-08
+175,ICICIBANK.NS,ICICI Bank Ltd.,Financial Services,,,16975336,14611657,1.1618,16,2026-12-08
+176,IONEXCHANG.NS,Ion Exchange (India) Ltd.,Utilities,,,665936,573815,1.1605,16,2026-12-08
+177,SIGNATURE.NS,Signatureglobal (India) Ltd.,Realty,,,681752,592878,1.1499,16,2026-12-08
+178,EPL.NS,EPL Ltd.,Capital Goods,,,633700,553616,1.1447,16,2026-12-08
+179,SHRIRAMFIN.NS,Shriram Finance Ltd.,Financial Services,,,8875995,7773526,1.1418,16,2026-12-08
+180,NYKAA.NS,FSN E-Commerce Ventures Ltd.,Consumer Services,,,5282626,4632994,1.1402,16,2026-12-08
+181,ADVENZYMES.NS,Advanced Enzyme Tech Ltd.,Healthcare,,,201344,176707,1.1394,16,2026-12-08
+182,DCMSHRIRAM.NS,DCM Shriram Ltd.,Diversified,,,32382,28478,1.1371,16,2026-12-08
+183,SBILIFE.NS,SBI Life Insurance Company Ltd.,Financial Services,,,1117181,984965,1.1342,16,2026-12-08
+184,LMW.NS,LMW Ltd.,Capital Goods,,,7025,6195,1.134,16,2026-12-08
+185,CRISIL.NS,CRISIL Ltd.,Financial Services,,,60629,53533,1.1326,16,2026-12-08
+186,DIACABS.NS,Diamond Power Infrastructure Ltd.,Capital Goods,,,2739370,2425410,1.1294,16,2026-12-08
+187,BAJAJ-AUTO.NS,Bajaj Auto Ltd.,Automobile and Auto Components,,,485882,432263,1.124,16,2026-12-08
+188,LTTS.NS,L&T Technology Services Ltd.,Information Technology,,,143651,128037,1.1219,16,2026-12-08
+189,PRSMJOHNSN.NS,Prism Johnson Ltd.,Construction Materials,,,149095,133060,1.1205,16,2026-12-08
+190,GMRAIRPORT.NS,GMR Airports Ltd.,Services,,,17000048,15186159,1.1194,16,2026-12-08
+191,BAJFINANCE.NS,Bajaj Finance Ltd.,Financial Services,,,9278086,8289722,1.1192,16,2026-12-08
+192,MSUMI.NS,Motherson Sumi Wiring India Ltd.,Automobile and Auto Components,,,11180223,10002521,1.1177,16,2026-12-08
+193,NEOGEN.NS,NEOGEN CHEMICALS LTD.,Chemicals,,,170175,152872,1.1132,16,2026-12-08
+194,ASKAUTOLTD.NS,ASK Automotive Ltd.,Automobile and Auto Components,,,140241,126387,1.1096,16,2026-12-08
+195,BPCL.NS,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,,,5253504,4747249,1.1066,16,2026-12-08
+196,SANSERA.NS,Sansera Engineering Ltd.,Automobile and Auto Components,,,185737,168444,1.1027,16,2026-12-08
+197,GRASIM.NS,Grasim Industries Ltd.,Construction Materials,,,822303,745794,1.1026,16,2026-12-08
+198,ONGC.NS,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,,,12412772,11283970,1.1,16,2026-12-08
+199,GAIL.NS,GAIL (India) Ltd.,Oil Gas & Consumable Fuels,,,12996696,11819068,1.0996,16,2026-12-08
+200,BHARTIARTL.NS,Bharti Airtel Ltd.,Telecommunication,,,6813152,6218689,1.0956,16,2026-12-08
+201,FDC.NS,FDC Ltd.,Healthcare,,,124420,113652,1.0947,16,2026-12-08
+202,MUTHOOTFIN.NS,Muthoot Finance Ltd.,Financial Services,,,1364796,1248015,1.0936,16,2026-12-08
+203,ATGL.NS,Adani Total Gas Ltd.,Oil Gas & Consumable Fuels,,,367300,338991,1.0835,16,2026-12-08
+204,TCS.NS,Tata Consultancy Services Ltd.,Information Technology,,,4116052,3805329,1.0817,16,2026-12-08
+205,RBA.NS,Restaurant Brands Asia Ltd.,Consumer Services,,,2708326,2509788,1.0791,16,2026-12-08
+206,TRANSRAILL.NS,Transrail Lighting Ltd.,Capital Goods,,,259344,240574,1.078,16,2026-12-08
+207,IOC.NS,Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,,,12043188,11173742,1.0778,16,2026-12-08
+208,ASTRAL.NS,Astral Ltd.,Capital Goods,,,411413,382418,1.0758,16,2026-12-08
+209,COROMANDEL.NS,Coromandel International Ltd.,Chemicals,,,200888,186841,1.0752,16,2026-12-08
+210,CASTROLIND.NS,Castrol India Ltd.,Oil Gas & Consumable Fuels,,,1583806,1477712,1.0718,16,2026-12-08
+211,NSLNISP.NS,NMDC Steel Ltd.,Metals & Mining,,,2095484,1962115,1.068,16,2026-12-08
+212,SAILIFE.NS,Sai Life Sciences Ltd.,Healthcare,,,814462,769729,1.0581,16,2026-12-08
+213,PREMIERENE.NS,Premier Energies Ltd.,Capital Goods,,,1340311,1267873,1.0571,16,2026-12-08
+214,PFC.NS,Power Finance Corporation Ltd.,Financial Services,,,7225021,6859763,1.0532,16,2026-12-08
+215,SUZLON.NS,Suzlon Energy Ltd.,Capital Goods,,,48307557,45870154,1.0531,16,2026-12-08
+216,JBMA.NS,JBM Auto Ltd.,Automobile and Auto Components,,,253651,241066,1.0522,16,2026-12-08
+217,UBL.NS,United Breweries Ltd.,Fast Moving Consumer Goods,,,132892,126832,1.0478,16,2026-12-08
+218,PIIND.NS,PI Industries Ltd.,Chemicals,,,1481188,1414039,1.0475,16,2026-12-08
+219,LUXIND.NS,Lux Industries Ltd.,Textiles,,,20698,19821,1.0442,16,2026-12-08
+220,RTNINDIA.NS,RattanIndia Enterprises Ltd.,Consumer Services,,,684779,656210,1.0435,16,2026-12-08
+221,MANYAVAR.NS,Vedant Fashions Ltd.,Consumer Services,,,144065,138525,1.04,16,2026-12-08
+222,ISGEC.NS,Isgec Heavy Engineering Ltd.,Construction,,,42768,41392,1.0332,16,2026-12-08
+223,HGINFRA.NS,H.G. Infra Engineering Ltd.,Construction,,,1149151,1112566,1.0329,16,2026-12-08
+224,SONATSOFTW.NS,Sonata Software Ltd.,Information Technology,,,753000,731601,1.0292,16,2026-12-08
+225,AEGISVOPAK.NS,Aegis Vopak Terminals Ltd.,Oil Gas & Consumable Fuels,,,657397,639748,1.0276,16,2026-12-08
+226,JUBLPHARMA.NS,Jubilant Pharmova Ltd.,Healthcare,,,139507,135771,1.0275,16,2026-12-08
+227,GMRP&UI.NS,GMR Power and Urban Infra Ltd.,Power,,,881359,858774,1.0263,16,2026-12-08
+228,MPHASIS.NS,MphasiS Ltd.,Information Technology,,,680189,664218,1.024,16,2026-12-08
+229,WIPRO.NS,Wipro Ltd.,Information Technology,,,13241206,12941557,1.0232,16,2026-12-08
+230,ANANDRATHI.NS,Anand Rathi Wealth Ltd.,Financial Services,,,235828,230563,1.0228,16,2026-12-08
+231,SHYAMMETL.NS,Shyam Metalics and Energy Ltd.,Capital Goods,,,290897,284870,1.0212,16,2026-12-08
+232,GAEL.NS,Gujarat Ambuja Exports Ltd.,Fast Moving Consumer Goods,,,394285,386761,1.0195,16,2026-12-08
+233,AAVAS.NS,Aavas Financiers Ltd.,Financial Services,,,208194,204560,1.0178,16,2026-12-08
+234,TORNTPOWER.NS,Torrent Power Ltd.,Power,,,269247,264585,1.0176,16,2026-12-08
+235,JPPOWER.NS,Jaiprakash Power Ventures Ltd.,Power,,,22252252,21885975,1.0167,16,2026-12-08
+236,LTF.NS,L&T Finance Ltd.,Financial Services,,,4293873,4230910,1.0149,16,2026-12-08
+237,PFIZER.NS,Pfizer Ltd.,Healthcare,,,12739,12556,1.0146,16,2026-12-08
+238,RECLTD.NS,REC Ltd.,Financial Services,,,3322818,3305619,1.0052,16,2026-12-08
+239,BDL.NS,Bharat Dynamics Ltd.,Capital Goods,,,1213794,1213680,1.0001,16,2026-12-08
+240,LODHA.NS,Lodha Developers Ltd.,Realty,,,1791080,1794658,0.998,16,2026-12-08
+241,INDIASHLTR.NS,India Shelter Finance Corporation Ltd.,Financial Services,,,105415,106131,0.9933,16,2026-12-08
+242,DCBBANK.NS,DCB Bank Ltd.,Financial Services,,,1693078,1705614,0.9927,16,2026-12-08
+243,TIMETECHNO.NS,Time Technoplast Ltd.,Capital Goods,,,3717787,3761955,0.9883,16,2026-12-08
+244,INDGN.NS,Indegene Ltd.,Healthcare,,,623233,631388,0.9871,16,2026-12-08
+245,MANAPPURAM.NS,Manappuram Finance Ltd.,Financial Services,,,8872974,8999331,0.986,16,2026-12-08
+246,RAINBOW.NS,Rainbow Childrens Medicare Ltd.,Healthcare,,,175327,178719,0.981,16,2026-12-08
+247,JSWENERGY.NS,JSW Energy Ltd.,Power,,,1832517,1868015,0.981,16,2026-12-08
+248,BRIGADE.NS,Brigade Enterprises Ltd.,Realty,,,814351,835566,0.9746,16,2026-12-08
+249,FINEORG.NS,Fine Organic Industries Ltd.,Chemicals,,,32588,33454,0.9741,16,2026-12-08
+250,AMBUJACEM.NS,Ambuja Cements Ltd.,Construction Materials,,,2591771,2660706,0.9741,16,2026-12-08
+251,SUMICHEM.NS,Sumitomo Chemical India Ltd.,Chemicals,,,288069,297606,0.968,16,2026-12-08
+252,GRANULES.NS,Granules India Ltd.,Healthcare,,,1302708,1347062,0.9671,16,2026-12-08
+253,SBFC.NS,SBFC Finance Ltd.,Financial Services,,,845030,876844,0.9637,16,2026-12-08
+254,AUROPHARMA.NS,Aurobindo Pharma Ltd.,Healthcare,,,1205243,1254419,0.9608,16,2026-12-08
+255,ERIS.NS,Eris Lifesciences Ltd.,Healthcare,,,68969,71886,0.9594,16,2026-12-08
+256,PRIVISCL.NS,Privi Speciality Chemicals Ltd.,Chemicals,,,124762,130065,0.9592,16,2026-12-08
+257,CGCL.NS,Capri Global Capital Ltd.,Financial Services,,,5977595,6233195,0.959,16,2026-12-08
+258,CHOICEIN.NS,Choice International Ltd.,Financial Services,,,634668,663845,0.956,16,2026-12-08
+259,INDIGO.NS,InterGlobe Aviation Ltd.,Services,,,767467,805497,0.9528,16,2026-12-08
+260,KALYANKJIL.NS,Kalyan Jewellers India Ltd.,Consumer Durables,,,12682446,13316444,0.9524,16,2026-12-08
+261,ALKEM.NS,Alkem Laboratories Ltd.,Healthcare,,,135083,141861,0.9522,16,2026-12-08
+262,IOB.NS,Indian Overseas Bank,Financial Services,,,6989647,7346859,0.9514,16,2026-12-08
+263,ASTRAMICRO.NS,Astra Microwave Products Ltd.,Capital Goods,,,285098,299852,0.9508,16,2026-12-08
+264,CSBBANK.NS,CSB Bank Ltd.,Financial Services,,,604901,636450,0.9504,16,2026-12-08
+265,EMIL.NS,Electronics Mart India Ltd.,Consumer Services,,,1165313,1227003,0.9497,16,2026-12-08
+266,VMART.NS,V-Mart Retail Ltd.,Consumer Services,,,59482,62692,0.9488,16,2026-12-08
+267,KANSAINER.NS,Kansai Nerolac Paints Ltd.,Consumer Durables,,,193052,203634,0.948,16,2026-12-08
+268,ENGINERSIN.NS,Engineers India Ltd.,Construction,,,2700701,2850751,0.9474,16,2026-12-08
+269,INDIANB.NS,Indian Bank,Financial Services,,,1610269,1709877,0.9417,16,2026-12-08
+270,METROPOLIS.NS,Metropolis Healthcare Ltd.,Healthcare,,,374344,400822,0.9339,16,2026-12-08
+271,JIOFIN.NS,Jio Financial Services Ltd.,Financial Services,,,10015127,10735604,0.9329,16,2026-12-08
+272,AUBANK.NS,AU Small Finance Bank Ltd.,Financial Services,,,2017736,2169032,0.9302,16,2026-12-08
+273,ULTRACEMCO.NS,UltraTech Cement Ltd.,Construction Materials,,,237112,254965,0.93,16,2026-12-08
+274,BLUEDART.NS,Blue Dart Express Ltd.,Services,,,7113,7653,0.9294,16,2026-12-08
+275,M&M.NS,Mahindra & Mahindra Ltd.,Automobile and Auto Components,,,2164160,2340065,0.9248,16,2026-12-08
+276,HDFCAMC.NS,HDFC Asset Management Company Ltd.,Financial Services,,,644056,696983,0.9241,16,2026-12-08
+277,PIDILITIND.NS,Pidilite Industries Ltd.,Chemicals,,,864844,938595,0.9214,16,2026-12-08
+278,CESC.NS,CESC Ltd.,Power,,,2189346,2380435,0.9197,16,2026-12-08
+279,BRITANNIA.NS,Britannia Industries Ltd.,Fast Moving Consumer Goods,,,411266,447366,0.9193,16,2026-12-08
+280,JSFB.NS,Jana Small Finance Bank Ltd.,Financial Services,,,234546,255891,0.9166,16,2026-12-08
+281,MFSL.NS,Max Financial Services Ltd.,Financial Services,,,873424,954375,0.9152,16,2026-12-08
+282,SYRMA.NS,Syrma SGS Technology Ltd.,Capital Goods,,,1110398,1216919,0.9125,16,2026-12-08
+283,HDFCBANK.NS,HDFC Bank Ltd.,Financial Services,,,33922717,37210610,0.9116,16,2026-12-08
+284,SUNPHARMA.NS,Sun Pharmaceutical Industries Ltd.,Healthcare,,,1840480,2024761,0.909,16,2026-12-08
+285,SWSOLAR.NS,Sterling and Wilson Renewable Energy Ltd.,Construction,,,1423418,1566307,0.9088,16,2026-12-08
+286,NAM-INDIA.NS,Nippon Life India Asset Management Ltd.,Financial Services,,,1105722,1216800,0.9087,16,2026-12-08
+287,UNOMINDA.NS,UNO Minda Ltd.,Automobile and Auto Components,,,939211,1034152,0.9082,16,2026-12-08
+288,TORNTPHARM.NS,Torrent Pharmaceuticals Ltd.,Healthcare,,,418160,460430,0.9082,16,2026-12-08
+289,DIVISLAB.NS,Divi's Laboratories Ltd.,Healthcare,,,623326,688578,0.9052,16,2026-12-08
+290,HAL.NS,Hindustan Aeronautics Ltd.,Capital Goods,,,978490,1086771,0.9004,16,2026-12-08
+291,GODREJCP.NS,Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,,,1338758,1493949,0.8961,16,2026-12-08
+292,BSOFT.NS,Birlasoft Ltd.,Information Technology,,,1965778,2198197,0.8943,16,2026-12-08
+293,GRWRHITECH.NS,Garware Hi-Tech Films Ltd.,Capital Goods,,,44187,49469,0.8932,16,2026-12-08
+294,LINDEINDIA.NS,Linde India Ltd.,Chemicals,,,31654,35444,0.8931,16,2026-12-08
+295,MARICO.NS,Marico Ltd.,Fast Moving Consumer Goods,,,1911065,2140511,0.8928,16,2026-12-08
+296,ACC.NS,ACC Ltd.,Construction Materials,,,126009,141165,0.8926,16,2026-12-08
+297,CIPLA.NS,Cipla Ltd.,Healthcare,,,1875597,2107914,0.8898,16,2026-12-08
+298,ALLCARGO.NS,Allcargo Logistics Ltd.,Services,,,1844178,2080532,0.8864,16,2026-12-08
+299,UNIONBANK.NS,Union Bank of India,Financial Services,,,14380919,16232096,0.886,16,2026-12-08
+300,LEMONTREE.NS,Lemon Tree Hotels Ltd.,Consumer Services,,,3494027,3947150,0.8852,16,2026-12-08
+301,VOLTAS.NS,Voltas Ltd.,Consumer Durables,,,1290282,1459103,0.8843,16,2026-12-08
+302,SBIN.NS,State Bank of India,Financial Services,,,12795384,14478172,0.8838,16,2026-12-08
+303,NESCO.NS,NESCO Ltd.,Services,,,34469,39066,0.8823,16,2026-12-08
+304,AFFLE.NS,Affle 3i Ltd.,Information Technology,,,120380,136596,0.8813,16,2026-12-08
+305,NBCC.NS,NBCC (India) Ltd.,Construction,,,5041013,5721328,0.8811,16,2026-12-08
+306,RAMCOCEM.NS,The Ramco Cements Ltd.,Construction Materials,,,143089,162637,0.8798,16,2026-12-08
+307,IGL.NS,Indraprastha Gas Ltd.,Oil Gas & Consumable Fuels,,,1217252,1386314,0.878,16,2026-12-08
+308,RCF.NS,Rashtriya Chemicals & Fertilizers Ltd.,Chemicals,,,554322,631626,0.8776,16,2026-12-08
+309,BANKBARODA.NS,Bank of Baroda,Financial Services,,,12378078,14138918,0.8755,16,2026-12-08
+310,POWERGRID.NS,Power Grid Corporation of India Ltd.,Power,,,10301894,11780820,0.8745,16,2026-12-08
+311,RAIN.NS,Rain Industries Ltd,Chemicals,,,2296666,2630337,0.8731,16,2026-12-08
+312,NEWGEN.NS,Newgen Software Technologies Ltd.,Information Technology,,,526612,603335,0.8728,16,2026-12-08
+313,VTL.NS,Vardhman Textiles Ltd.,Textiles,,,195380,224398,0.8707,16,2026-12-08
+314,GLAXO.NS,Glaxosmithkline Pharmaceuticals Ltd.,Healthcare,,,86027,98813,0.8706,16,2026-12-08
+315,USHAMART.NS,Usha Martin Ltd.,Capital Goods,,,266523,307137,0.8678,16,2026-12-08
+316,BERGEPAINT.NS,Berger Paints India Ltd.,Consumer Durables,,,373111,430312,0.8671,16,2026-12-08
+317,KAJARIACER.NS,Kajaria Ceramics Ltd.,Consumer Durables,,,247960,286020,0.8669,16,2026-12-08
+318,JSWINFRA.NS,JSW Infrastructure Ltd.,Services,,,1810440,2095973,0.8638,16,2026-12-08
+319,IDFCFIRSTB.NS,IDFC First Bank Ltd.,Financial Services,,,25900640,30087913,0.8608,16,2026-12-08
+320,JKIL.NS,J.Kumar Infraprojects Ltd.,Construction,,,53981,62754,0.8602,16,2026-12-08
+321,VSTIND.NS,VST Industries Ltd.,Fast Moving Consumer Goods,,,67264,78522,0.8566,16,2026-12-08
+322,DLF.NS,DLF Ltd.,Realty,,,2316169,2708021,0.8553,16,2026-12-08
+323,GMDCLTD.NS,Gujarat Mineral Development Corporation Ltd.,Metals & Mining,,,526824,617095,0.8537,16,2026-12-08
+324,PETRONET.NS,Petronet LNG Ltd.,Oil Gas & Consumable Fuels,,,2597608,3044454,0.8532,16,2026-12-08
+325,RITES.NS,RITES Ltd.,Construction,,,415239,487443,0.8519,16,2026-12-08
+326,TATACONSUM.NS,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,,,1334801,1572027,0.8491,16,2026-12-08
+327,SOLARINDS.NS,Solar Industries India Ltd.,Chemicals,,,101714,120315,0.8454,16,2026-12-08
+328,PNGJL.NS,P N Gadgil Jewellers Ltd.,Consumer Durables,,,281076,332826,0.8445,16,2026-12-08
+329,KRBL.NS,KRBL Ltd.,Fast Moving Consumer Goods,,,300924,356528,0.844,16,2026-12-08
+330,MAHSCOOTER.NS,Maharashtra Scooters Ltd.,Financial Services,12632.0,-0.65,2222,2637,0.8426,16,2026-12-07
+331,PNBHOUSING.NS,PNB Housing Finance Ltd.,Financial Services,,,543888,645823,0.8422,16,2026-12-08
+332,AXISBANK.NS,Axis Bank Ltd.,Financial Services,,,7229389,8588852,0.8417,16,2026-12-08
+333,PPLPHARMA.NS,Piramal Pharma Ltd.,Healthcare,,,5696375,6786641,0.8394,16,2026-12-08
+334,AARTIPHARM.NS,Aarti Pharmalabs Ltd.,Healthcare,,,518897,622578,0.8335,16,2026-12-08
+335,SPARC.NS,Sun Pharma Advanced Research Company Ltd.,Healthcare,,,468323,561842,0.8335,16,2026-12-08
+336,CCL.NS,CCL Products (I) Ltd.,Fast Moving Consumer Goods,,,229665,276602,0.8303,16,2026-12-08
+337,VINATIORGA.NS,Vinati Organics Ltd.,Chemicals,,,29153,35118,0.8301,16,2026-12-08
+338,TRIVENI.NS,Triveni Engineering & Industries Ltd.,Fast Moving Consumer Goods,,,1051941,1268606,0.8292,16,2026-12-08
+339,EQUITASBNK.NS,Equitas Small Finance Bank Ltd.,Financial Services,,,8093545,9774336,0.828,16,2026-12-08
+340,IRCTC.NS,Indian Railway Catering And Tourism Corporation Ltd.,Consumer Services,,,687608,833471,0.825,16,2026-12-08
+341,OLECTRA.NS,Olectra Greentech Ltd.,Automobile and Auto Components,,,273447,332265,0.823,16,2026-12-08
+342,GNFC.NS,Gujarat Narmada Valley Fertilizers and Chemicals Ltd.,Chemicals,,,212204,260533,0.8145,16,2026-12-08
+343,IDEA.NS,Vodafone Idea Ltd.,Telecommunication,,,248850472,305537415,0.8145,16,2026-12-08
+344,HINDCOPPER.NS,Hindustan Copper Ltd.,Metals & Mining,,,3221094,3957950,0.8138,16,2026-12-08
+345,PRUDENT.NS,Prudent Corporate Advisory Services Ltd.,Financial Services,,,13897,17086,0.8134,16,2026-12-08
+346,DATAMATICS.NS,Datamatics Global Services Ltd.,Information Technology,,,43993,54124,0.8128,16,2026-12-08
+347,PARAS.NS,Paras Defence and Space Technologies Ltd.,Capital Goods,,,1934732,2394456,0.808,16,2026-12-08
+348,TARIL.NS,Transformers And Rectifiers (India) Ltd.,Capital Goods,,,818662,1017476,0.8046,16,2026-12-08
+349,MINDACORP.NS,Minda Corporation Ltd.,Automobile and Auto Components,,,215328,267844,0.8039,16,2026-12-08
+350,TVSMOTOR.NS,TVS Motor Company Ltd.,Automobile and Auto Components,,,719924,897531,0.8021,16,2026-12-08
+351,RPOWER.NS,Reliance Power Ltd.,Power,,,12902864,16100452,0.8014,16,2026-12-08
+352,DHANUKA.NS,Dhanuka Agritech Ltd.,Chemicals,,,42705,53421,0.7994,16,2026-12-08
+353,HIKAL.NS,Hikal Ltd.,Healthcare,,,164789,206807,0.7968,16,2026-12-08
+354,PERSISTENT.NS,Persistent Systems Ltd.,Information Technology,,,472579,593261,0.7966,16,2026-12-08
+355,KIRLOSENG.NS,Kirloskar Oil Eng Ltd.,Capital Goods,,,274802,345702,0.7949,16,2026-12-08
+356,APLLTD.NS,Alembic Pharmaceuticals Ltd.,Healthcare,,,245176,308602,0.7945,16,2026-12-08
+357,BLUESTARCO.NS,Blue Star Ltd.,Consumer Durables,,,526451,664224,0.7926,16,2026-12-08
+358,IMFA.NS,Indian Metals & Ferro Alloys Ltd.,Metals & Mining,,,67979,85779,0.7925,16,2026-12-08
+359,STLTECH.NS,Sterlite Technologies Ltd.,Telecommunication,,,2122054,2691509,0.7884,16,2026-12-08
+360,NESTLEIND.NS,Nestle India Ltd.,Fast Moving Consumer Goods,,,1060965,1347525,0.7873,16,2026-12-08
+361,360ONE.NS,360 ONE WAM Ltd.,Financial Services,,,667654,852078,0.7836,16,2026-12-08
+362,RTNPOWER.NS,RattanIndia Power Ltd.,Power,,,7547341,9689931,0.7789,16,2026-12-08
+363,NATIONALUM.NS,National Aluminium Co. Ltd.,Metals & Mining,,,5580656,7169239,0.7784,16,2026-12-08
+364,HCG.NS,Healthcare Global Enterprises Ltd.,Healthcare,,,90577,116366,0.7784,16,2026-12-08
+365,TATASTEEL.NS,Tata Steel Ltd.,Metals & Mining,,,37103867,47710070,0.7777,16,2026-12-08
+366,HDFCLIFE.NS,HDFC Life Insurance Company Ltd.,Financial Services,,,2499166,3218801,0.7764,16,2026-12-08
+367,UNITDSPR.NS,United Spirits Ltd.,Fast Moving Consumer Goods,,,524298,680360,0.7706,16,2026-12-08
+368,INOXGREEN.NS,Inox Green Energy Services Ltd.,Power,,,2252528,2924686,0.7702,16,2026-12-08
+369,JUSTDIAL.NS,Justdial Ltd.,Consumer Services,,,134636,175859,0.7656,16,2026-12-08
+370,MOTHERSON.NS,Samvardhana Motherson International Ltd.,Automobile and Auto Components,,,13610884,17781020,0.7655,16,2026-12-08
+371,CGPOWER.NS,CG Power and Industrial Solutions Ltd.,Capital Goods,,,2372832,3104673,0.7643,16,2026-12-08
+372,JKPAPER.NS,JK Paper Ltd.,Forest Materials,,,172685,227255,0.7599,16,2026-12-08
+373,STARCEMENT.NS,Star Cement Ltd.,Construction Materials,,,93551,123252,0.759,16,2026-12-08
+374,ASTERDM.NS,Aster DM Healthcare Ltd.,Healthcare,,,864722,1140284,0.7583,16,2026-12-08
+375,OFSS.NS,Oracle Financial Services Software Ltd.,Information Technology,,,146975,194173,0.7569,16,2026-12-08
+376,POWERINDIA.NS,Hitachi Energy India Ltd.,Capital Goods,,,105936,140025,0.7566,16,2026-12-08
+377,BHEL.NS,Bharat Heavy Electricals Ltd.,Capital Goods,,,5931443,7851632,0.7554,16,2026-12-08
+378,NAZARA.NS,Nazara Technologies Ltd.,Media Entertainment & Publication,,,645548,855076,0.755,16,2026-12-08
+379,LUMAXTECH.NS,Lumax Auto Technologies Ltd.,Automobile and Auto Components,,,94664,125704,0.7531,16,2026-12-08
+380,TEXRAIL.NS,Texmaco Rail & Eng. Ltd.,Capital Goods,,,2474136,3288117,0.7524,16,2026-12-08
+381,BAJAJHLDNG.NS,Bajaj Holdings & Investment Ltd.,Financial Services,,,52369,69613,0.7523,16,2026-12-08
+382,HEXT.NS,Hexaware Technologies Ltd.,Information Technology,,,350269,465795,0.752,16,2026-12-08
+383,INOXWIND.NS,Inox Wind Ltd.,Capital Goods,,,13044839,17435051,0.7482,16,2026-12-08
+384,NH.NS,Narayana Hrudayalaya Ltd.,Healthcare,,,167015,223780,0.7463,16,2026-12-08
+385,AIAENG.NS,AIA Engineering Ltd.,Capital Goods,,,72112,96829,0.7447,16,2026-12-08
+386,MANKIND.NS,Mankind Pharma Ltd.,Healthcare,,,306699,411886,0.7446,16,2026-12-08
+387,COALINDIA.NS,Coal India Ltd.,Oil Gas & Consumable Fuels,,,7553085,10152429,0.744,16,2026-12-08
+388,ATUL.NS,Atul Ltd.,Chemicals,,,21259,28585,0.7437,16,2026-12-08
+389,KOTAKBANK.NS,Kotak Mahindra Bank Ltd.,Financial Services,,,12729978,17120157,0.7436,16,2026-12-08
+390,TRENT.NS,Trent Ltd.,Consumer Services,,,739977,997389,0.7419,16,2026-12-08
+391,GICRE.NS,General Insurance Corporation of India,Financial Services,,,509287,688284,0.7399,16,2026-12-08
+392,LAURUSLABS.NS,Laurus Labs Ltd.,Healthcare,,,2014459,2730177,0.7378,16,2026-12-08
+393,RAYMONDLSL.NS,Raymond Lifestyle Ltd.,Textiles,,,85955,116715,0.7365,16,2026-12-08
+394,CELLO.NS,Cello World Ltd.,Consumer Durables,,,138835,188848,0.7352,16,2026-12-08
+395,TSFINV.NS,TSF Investments Ltd.,Financial Services,,,54547,74331,0.7338,16,2026-12-08
+396,DELHIVERY.NS,Delhivery Ltd.,Services,,,2273645,3099024,0.7337,16,2026-12-08
+397,RKFORGE.NS,Ramkrishna Forgings Ltd.,Automobile and Auto Components,,,528450,721993,0.7319,16,2026-12-08
+398,LLOYDSME.NS,Lloyds Metals And Energy Ltd.,Metals & Mining,,,395816,543185,0.7287,16,2026-12-08
+399,BAJAJELEC.NS,Bajaj Electricals Ltd,Consumer Durables,,,57248,78598,0.7284,16,2026-12-08
+400,SJVN.NS,SJVN Ltd.,Power,,,1521923,2089905,0.7282,16,2026-12-08
+401,BLS.NS,BLS International Services Ltd.,Consumer Services,,,642127,883651,0.7267,16,2026-12-08
+402,EMBDL.NS,Embassy Developments Ltd.,Realty,,,1838650,2537687,0.7245,16,2026-12-08
+403,FIVESTAR.NS,Five-Star Business Finance Ltd.,Financial Services,,,534594,738407,0.724,16,2026-12-08
+404,COHANCE.NS,Cohance Lifesciences Ltd.,Healthcare,,,2211032,3055987,0.7235,16,2026-12-08
+405,VENTIVE.NS,Ventive Hospitality Ltd.,Consumer Services,,,12198,16924,0.7208,16,2026-12-08
+406,KPRMILL.NS,K.P.R. Mill Ltd.,Textiles,,,352610,490958,0.7182,16,2026-12-08
+407,INDUSTOWER.NS,Indus Towers Ltd.,Telecommunication,,,2140852,2995735,0.7146,16,2026-12-08
+408,EPIGRAL.NS,Epigral Ltd.,Chemicals,,,26368,36927,0.7141,16,2026-12-08
+409,UNIMECH.NS,Unimech Aerospace and Manufacturing Ltd.,Capital Goods,,,99693,139641,0.7139,16,2026-12-08
+410,ACUTAAS.NS,Acutaas Chemicals Ltd.,Healthcare,,,316384,443407,0.7135,16,2026-12-08
+411,HAVELLS.NS,Havells India Ltd.,Consumer Durables,,,739602,1038665,0.7121,16,2026-12-08
+412,JUBLFOOD.NS,Jubilant Foodworks Ltd.,Consumer Services,,,938663,1322605,0.7097,16,2026-12-08
+413,KIRLOSBROS.NS,Kirloskar Brothers Ltd.,Capital Goods,,,32311,45552,0.7093,16,2026-12-08
+414,ADANIPORTS.NS,Adani Ports and Special Economic Zone Ltd.,Services,,,1928242,2725589,0.7075,16,2026-12-08
+415,PGEL.NS,PG Electroplast Ltd.,Consumer Durables,,,1180952,1672161,0.7062,16,2026-12-08
+416,IRFC.NS,Indian Railway Finance Corporation Ltd.,Financial Services,,,7349711,10411651,0.7059,16,2026-12-08
+417,FINPIPE.NS,Finolex Industries Ltd.,Capital Goods,,,279795,396980,0.7048,16,2026-12-08
+418,PHOENIXLTD.NS,Phoenix Mills Ltd.,Realty,,,571882,811703,0.7045,16,2026-12-08
+419,HYUNDAI.NS,Hyundai Motor India Ltd.,Automobile and Auto Components,,,747932,1061777,0.7044,16,2026-12-08
+420,MAPMYINDIA.NS,C.E. Info Systems Ltd.,Information Technology,,,69400,98577,0.704,16,2026-12-08
+421,SKYGOLD.NS,SKY GOLD AND DIAMONDS Ltd.,Consumer Durables,,,896135,1273829,0.7035,16,2026-12-08
+422,JSWSTEEL.NS,JSW Steel Ltd.,Metals & Mining,,,1550129,2206432,0.7026,16,2026-12-08
+423,BALKRISIND.NS,Balkrishna Industries Ltd.,Automobile and Auto Components,,,92389,131882,0.7005,16,2026-12-08
+424,ETERNAL.NS,Eternal Ltd.,Consumer Services,,,14506630,20722681,0.7,16,2026-12-08
+425,BASF.NS,BASF India Ltd.,Chemicals,,,16063,23061,0.6965,16,2026-12-08
+426,VGUARD.NS,V-Guard Industries Ltd.,Consumer Durables,,,337190,484525,0.6959,16,2026-12-08
+427,MASTEK.NS,Mastek Ltd.,Information Technology,,,36419,52455,0.6943,16,2026-12-08
+428,TATACHEM.NS,Tata Chemicals Ltd.,Chemicals,,,2537256,3666618,0.692,16,2026-12-08
+429,GPPL.NS,Gujarat Pipavav Port Ltd.,Services,,,781216,1141145,0.6846,16,2026-12-08
+430,INDHOTEL.NS,Indian Hotels Co. Ltd.,Consumer Services,,,2390732,3499658,0.6831,16,2026-12-08
+431,ELECTCAST.NS,Electrosteel Castings Ltd.,Capital Goods,,,691521,1016001,0.6806,16,2026-12-08
+432,PATANJALI.NS,Patanjali Foods Ltd.,Fast Moving Consumer Goods,,,1739749,2558147,0.6801,16,2026-12-08
+433,WABAG.NS,Va Tech Wabag Ltd.,Utilities,,,303198,446033,0.6798,16,2026-12-08
+434,BALUFORGE.NS,Balu Forge Industries Ltd.,Capital Goods,,,523406,770988,0.6789,16,2026-12-08
+435,TATAINVEST.NS,Tata Investment Corporation Ltd.,Financial Services,,,999684,1483473,0.6739,16,2026-12-08
+436,APOLLOTYRE.NS,Apollo Tyres Ltd.,Automobile and Auto Components,,,648470,963325,0.6732,16,2026-12-08
+437,VOLTAMP.NS,Voltamp Transformers Ltd,Capital Goods,,,9436,14018,0.6731,16,2026-12-08
+438,AWFIS.NS,Awfis Space Solutions Ltd.,Services,,,163767,244155,0.6708,16,2026-12-08
+439,UJJIVANSFB.NS,Ujjivan Small Finance Bank Ltd.,Financial Services,,,12696520,18955689,0.6698,16,2026-12-08
+440,EUREKAFORB.NS,Eureka Forbes Ltd.,Consumer Durables,,,110426,165032,0.6691,16,2026-12-08
+441,CANFINHOME.NS,Can Fin Homes Ltd.,Financial Services,,,118913,177711,0.6691,16,2026-12-08
+442,CIEINDIA.NS,CIE Automotive India Ltd.,Automobile and Auto Components,,,228731,342476,0.6679,16,2026-12-08
+443,VIPIND.NS,V.I.P. Industries Ltd.,Consumer Durables,,,262166,392961,0.6672,16,2026-12-08
+444,NCC.NS,NCC Ltd.,Construction,,,1207476,1821869,0.6628,16,2026-12-08
+445,ABSLAMC.NS,Aditya Birla Sun Life AMC Ltd.,Financial Services,,,113838,172074,0.6616,16,2026-12-08
+446,RELAXO.NS,Relaxo Footwears Ltd.,Consumer Durables,,,145170,219551,0.6612,16,2026-12-08
+447,HCC.NS,Hindustan Construction Co. Ltd.,Construction,,,14482554,21912432,0.6609,16,2026-12-08
+448,POLYMED.NS,Poly Medicure Ltd.,Healthcare,,,37656,57123,0.6592,16,2026-12-08
+449,OSWALPUMPS.NS,Oswal Pumps Ltd.,Capital Goods,,,423029,642592,0.6583,16,2026-12-08
+450,VMM.NS,Vishal Mega Mart Ltd.,Consumer Services,,,5362555,8155002,0.6576,16,2026-12-08
+451,JKTYRE.NS,JK Tyre & Industries Ltd.,Automobile and Auto Components,,,343369,522400,0.6573,16,2026-12-08
+452,POONAWALLA.NS,Poonawalla Fincorp Ltd.,Financial Services,,,1276974,1943627,0.657,16,2026-12-08
+453,NETWEB.NS,Netweb Technologies India Ltd.,Information Technology,,,558032,852519,0.6546,16,2026-12-08
+454,DMART.NS,Avenue Supermarts Ltd.,Consumer Services,,,235535,360989,0.6525,16,2026-12-08
+455,NHPC.NS,NHPC Ltd.,Power,,,6965396,10680571,0.6522,16,2026-12-08
+456,UTIAMC.NS,UTI Asset Management Company Ltd.,Financial Services,,,45335,69748,0.65,16,2026-12-08
+457,SCHNEIDER.NS,Schneider Electric Infrastructure Ltd.,Capital Goods,,,121980,187817,0.6495,16,2026-12-08
+458,TATAPOWER.NS,Tata Power Co. Ltd.,Power,,,5108703,7865892,0.6495,16,2026-12-08
+459,ALIVUS.NS,Alivus Life Sciences Ltd.,Healthcare,,,145277,224114,0.6482,16,2026-12-08
+460,YATHARTH.NS,Yatharth Hospital & Trauma Care Services Ltd.,Healthcare,,,148423,229009,0.6481,16,2026-12-08
+461,SAGILITY.NS,Sagility Ltd.,Information Technology,,,17288667,26867186,0.6435,16,2026-12-08
+462,SANDUMA.NS,Sandur Manganese & Iron Ores Ltd.,Oil Gas & Consumable Fuels,,,663329,1031136,0.6433,16,2026-12-08
+463,EASEMYTRIP.NS,Easy Trip Planners Ltd.,Consumer Services,,,16204960,25275382,0.6411,16,2026-12-08
+464,MOTILALOFS.NS,Motilal Oswal Financial Services Ltd.,Financial Services,,,843946,1319350,0.6397,16,2026-12-08
+465,ZFCVINDIA.NS,ZF Commercial Vehicle Control Systems India Ltd.,Automobile and Auto Components,,,60782,95252,0.6381,16,2026-12-08
+466,RBLBANK.NS,RBL Bank Ltd.,Financial Services,,,2541709,3986417,0.6376,16,2026-12-08
+467,NAUKRI.NS,Info Edge (India) Ltd.,Consumer Services,,,751122,1180289,0.6364,16,2026-12-08
+468,SWIGGY.NS,Swiggy Ltd.,Consumer Services,,,13520129,21254514,0.6361,16,2026-12-08
+469,CHOLAHLDNG.NS,Cholamandalam Financial Holdings Ltd.,Financial Services,,,78246,123382,0.6342,16,2026-12-08
+470,CAPLIPOINT.NS,Caplin Point Laboratories Ltd.,Healthcare,,,109164,173885,0.6278,16,2026-12-08
+471,ESCORTS.NS,Escorts Kubota Ltd.,Capital Goods,,,92746,148177,0.6259,16,2026-12-08
+472,MRPL.NS,Mangalore Refinery & Petrochemicals Ltd.,Oil Gas & Consumable Fuels,,,2128055,3417202,0.6227,16,2026-12-08
+473,BORORENEW.NS,Borosil Renewables Ltd.,Capital Goods,,,655865,1054191,0.6222,16,2026-12-08
+474,ICICIGI.NS,ICICI Lombard General Insurance Company Ltd.,Financial Services,,,434173,697816,0.6222,16,2026-12-08
+475,ZYDUSWELL.NS,Zydus Wellness Ltd.,Fast Moving Consumer Goods,,,88044,141765,0.6211,16,2026-12-08
+476,ZENTEC.NS,Zen Technologies Ltd.,Capital Goods,,,301775,487061,0.6196,16,2026-12-08
+477,TBOTEK.NS,TBO Tek Ltd.,Consumer Services,,,53045,85631,0.6195,16,2026-12-08
+478,KSL.NS,Kalyani Steels Ltd.,Capital Goods,,,17009,27534,0.6177,16,2026-12-08
+479,COCHINSHIP.NS,Cochin Shipyard Ltd.,Capital Goods,,,712729,1154447,0.6174,16,2026-12-08
+480,J&KBANK.NS,Jammu & Kashmir Bank Ltd.,Financial Services,,,2934557,4766610,0.6156,16,2026-12-08
+481,MARKSANS.NS,Marksans Pharma Ltd.,Healthcare,,,581434,945036,0.6153,16,2026-12-08
+482,WESTLIFE.NS,Westlife Foodworld Ltd.,Consumer Services,,,138955,226284,0.6141,16,2026-12-08
+483,ABREL.NS,Aditya Birla Real Estate Ltd.,Forest Materials,,,130433,212737,0.6131,16,2026-12-08
+484,SAIL.NS,Steel Authority of India Ltd.,Metals & Mining,,,6776446,11063321,0.6125,16,2026-12-08
+485,PVRINOX.NS,PVR INOX Ltd.,Media Entertainment & Publication,,,462280,758505,0.6095,16,2026-12-08
+486,AWL.NS,AWL Agri Business Ltd.,Fast Moving Consumer Goods,,,928683,1525648,0.6087,16,2026-12-08
+487,TDPOWERSYS.NS,TD Power Systems Ltd.,Capital Goods,,,2672872,4395425,0.6081,16,2026-12-08
+488,SAREGAMA.NS,Saregama India Ltd,Media Entertainment & Publication,,,389576,641412,0.6074,16,2026-12-08
+489,PAYTM.NS,One 97 Communications Ltd.,Financial Services,,,3007178,4960676,0.6062,16,2026-12-08
+490,KRN.NS,KRN Heat Exchanger and Refrigeration Ltd.,Capital Goods,,,174685,289495,0.6034,16,2026-12-08
+491,GULFOILLUB.NS,Gulf Oil Lubricants India Ltd.,Oil Gas & Consumable Fuels,,,37890,62912,0.6023,16,2026-12-08
+492,CENTURYPLY.NS,Century Plyboards (India) Ltd.,Consumer Durables,,,64683,107797,0.6,16,2026-12-08
+493,CDSL.NS,Central Depository Services (India) Ltd.,Financial Services,,,1086823,1817134,0.5981,16,2026-12-08
+494,KARURVYSYA.NS,Karur Vysya Bank Ltd.,Financial Services,,,3072947,5146132,0.5971,16,2026-12-08
+495,ABCAPITAL.NS,Aditya Birla Capital Ltd.,Financial Services,,,1884910,3157359,0.597,16,2026-12-08
+496,EICHERMOT.NS,Eicher Motors Ltd.,Automobile and Auto Components,,,440322,738660,0.5961,16,2026-12-08
+497,ABBOTINDIA.NS,Abbott India Ltd.,Healthcare,,,4861,8192,0.5934,16,2026-12-08
+498,EXIDEIND.NS,Exide Industries Ltd.,Automobile and Auto Components,,,1297211,2193532,0.5914,16,2026-12-08
+499,JAMNAAUTO.NS,Jamna Auto Industries Ltd.,Automobile and Auto Components,,,1454097,2464847,0.5899,16,2026-12-08
+500,GRAPHITE.NS,Graphite India Ltd.,Capital Goods,,,370527,628246,0.5898,16,2026-12-08
+501,IRB.NS,IRB Infrastructure Developers Ltd.,Construction,,,4314372,7333407,0.5883,16,2026-12-08
+502,NMDC.NS,NMDC Ltd.,Metals & Mining,,,8480117,14417469,0.5882,16,2026-12-08
+503,INDUSINDBK.NS,IndusInd Bank Ltd.,Financial Services,,,2402264,4093439,0.5869,16,2026-12-08
+504,SIEMENS.NS,Siemens Ltd.,Capital Goods,,,126380,215361,0.5868,16,2026-12-08
+505,NLCINDIA.NS,NLC India Ltd.,Power,,,1049479,1790645,0.5861,16,2026-12-08
+506,IRCON.NS,IRCON International Ltd.,Construction,,,1092405,1865920,0.5855,16,2026-12-08
+507,MCX.NS,Multi Commodity Exchange of India Ltd.,Financial Services,,,1451967,2480245,0.5854,16,2026-12-08
+508,SUNDARMFIN.NS,Sundaram Finance Ltd.,Financial Services,,,42664,72977,0.5846,16,2026-12-08
+509,MTARTECH.NS,MTAR Technologies Ltd.,Capital Goods,,,224533,384847,0.5834,16,2026-12-08
+510,ALKYLAMINE.NS,Alkyl Amines Chemicals Ltd.,Chemicals,,,39264,67331,0.5831,16,2026-12-08
+511,CONCORDBIO.NS,Concord Biotech Ltd.,Healthcare,,,269032,463253,0.5807,16,2026-12-08
+512,IDBI.NS,IDBI Bank Ltd.,Financial Services,,,2460918,4271171,0.5762,16,2026-12-08
+513,INDIACEM.NS,India Cements Ltd.,Construction Materials,,,462796,804223,0.5755,16,2026-12-08
+514,RAILTEL.NS,Railtel Corporation Of India Ltd.,Telecommunication,,,421292,733879,0.5741,16,2026-12-08
+515,INOXINDIA.NS,INOX India Ltd.,Capital Goods,,,298144,519460,0.5739,16,2026-12-08
+516,MIDHANI.NS,Mishra Dhatu Nigam Ltd.,Capital Goods,,,404749,705409,0.5738,16,2026-12-08
+517,ADANIENSOL.NS,Adani Energy Solutions Ltd.,Power,,,1418033,2474744,0.573,16,2026-12-08
+518,KITEX.NS,Kitex Garments Ltd.,Textiles,,,7467126,13038438,0.5727,16,2026-12-08
+519,BATAINDIA.NS,Bata India Ltd.,Consumer Durables,,,72310,126277,0.5726,16,2026-12-08
+520,BBL.NS,Bharat Bijlee Ltd.,Capital Goods,,,16173,28426,0.569,16,2026-12-08
+521,LUPIN.NS,Lupin Ltd.,Healthcare,,,524549,922031,0.5689,16,2026-12-08
+522,CUMMINSIND.NS,Cummins India Ltd.,Capital Goods,,,447132,788455,0.5671,16,2026-12-08
+523,CARBORUNIV.NS,Carborundum Universal Ltd.,Capital Goods,,,317524,560287,0.5667,16,2026-12-08
+524,TRITURBINE.NS,Triveni Turbine Ltd.,Capital Goods,,,516784,916027,0.5642,16,2026-12-08
+525,LLOYDSENGG.NS,Lloyds Engineering Works Ltd.,Capital Goods,,,2726782,4834943,0.564,16,2026-12-08
+526,PNB.NS,Punjab National Bank,Financial Services,,,20452252,36326290,0.563,16,2026-12-08
+527,MARUTI.NS,Maruti Suzuki India Ltd.,Automobile and Auto Components,,,376883,673244,0.5598,16,2026-12-08
+528,SCI.NS,Shipping Corporation of India Ltd.,Services,,,884685,1584123,0.5585,16,2026-12-08
+529,SUBROS.NS,Subros Ltd.,Capital Goods,,,296681,531502,0.5582,16,2026-12-08
+530,POLYPLEX.NS,Polyplex Corporation Ltd.,Capital Goods,,,57906,104188,0.5558,16,2026-12-08
+531,CHALET.NS,Chalet Hotels Ltd.,Consumer Services,,,121276,218635,0.5547,16,2026-12-08
+532,POWERMECH.NS,Power Mech Projects Ltd.,Construction,,,27886,50269,0.5547,16,2026-12-08
+533,GODREJAGRO.NS,Godrej Agrovet Ltd.,Fast Moving Consumer Goods,,,67229,121661,0.5526,16,2026-12-08
+534,BANDHANBNK.NS,Bandhan Bank Ltd.,Financial Services,,,4480830,8141021,0.5504,16,2026-12-08
+535,CAMPUS.NS,Campus Activewear Ltd.,Consumer Durables,,,399759,726434,0.5503,16,2026-12-08
+536,IPCALAB.NS,Ipca Laboratories Ltd.,Healthcare,,,212590,386747,0.5497,16,2026-12-08
+537,GPIL.NS,Godawari Power & Ispat Ltd.,Capital Goods,,,741152,1355257,0.5469,16,2026-12-08
+538,SONACOMS.NS,Sona BLW Precision Forgings Ltd.,Automobile and Auto Components,,,1152675,2112378,0.5457,16,2026-12-08
+539,ENDURANCE.NS,Endurance Technologies Ltd.,Automobile and Auto Components,,,72962,133745,0.5455,16,2026-12-08
+540,ZEEL.NS,Zee Entertainment Enterprises Ltd.,Media Entertainment & Publication,,,5885142,10798781,0.545,16,2026-12-08
+541,YESBANK.NS,Yes Bank Ltd.,Financial Services,,,56173161,103535416,0.5426,16,2026-12-08
+542,MANORAMA.NS,Manorama Industries Ltd.,Fast Moving Consumer Goods,,,66422,122507,0.5422,16,2026-12-08
+543,WELCORP.NS,Welspun Corp Ltd.,Capital Goods,,,417042,771004,0.5409,16,2026-12-08
+544,HINDALCO.NS,Hindalco Industries Ltd.,Metals & Mining,,,4454660,8244420,0.5403,16,2026-12-08
+545,NTPCGREEN.NS,NTPC Green Energy Ltd.,Power,,,811502,1501872,0.5403,16,2026-12-08
+546,CAMS.NS,Computer Age Management Services Ltd.,Financial Services,,,834658,1559087,0.5354,16,2026-12-08
+547,HEG.NS,H.E.G. Ltd.,Capital Goods,366.2,3.5,7072255,13241239,0.5341,16,2026-12-07
+548,TANLA.NS,Tanla Platforms Ltd.,Information Technology,,,337200,634193,0.5317,16,2026-12-08
+549,GANECOS.NS,Ganesha Ecosphere Ltd.,Textiles,,,33852,63722,0.5312,16,2026-12-08
+550,HONAUT.NS,Honeywell Automation India Ltd.,Capital Goods,,,1635,3096,0.5281,16,2026-12-08
+551,SFL.NS,Sheela Foam Ltd.,Consumer Durables,,,42346,80414,0.5266,16,2026-12-08
+552,CEATLTD.NS,Ceat Ltd.,Automobile and Auto Components,,,42710,81153,0.5263,16,2026-12-08
+553,BOSCH-HCIL.NS,Bosch Home Comfort India Ltd.,Consumer Durables,,,12209,23218,0.5258,16,2026-12-08
+554,JINDALSAW.NS,Jindal Saw Ltd.,Capital Goods,,,467923,890324,0.5256,16,2026-12-08
+555,KSCL.NS,Kaveri Seed Company Ltd.,Fast Moving Consumer Goods,,,43563,83018,0.5247,16,2026-12-08
+556,GILLETTE.NS,Gillette India Ltd.,Fast Moving Consumer Goods,,,10248,19539,0.5245,16,2026-12-08
+557,ALOKINDS.NS,Alok Industries Ltd.,Textiles,,,3042173,5807318,0.5239,16,2026-12-08
+558,SARDAEN.NS,Sarda Energy and Minerals Ltd.,Metals & Mining,,,132665,253316,0.5237,16,2026-12-08
+559,STAR.NS,Strides Pharma Science Ltd.,Healthcare,,,138632,265266,0.5226,16,2026-12-08
+560,CUB.NS,City Union Bank Ltd.,Financial Services,,,3512164,6762932,0.5193,16,2026-12-08
+561,LICHSGFIN.NS,LIC Housing Finance Ltd.,Financial Services,,,2048042,3961450,0.517,16,2026-12-08
+562,BSE.NS,BSE Ltd.,Financial Services,,,1920748,3725131,0.5156,16,2026-12-08
+563,ASHOKLEY.NS,Ashok Leyland Ltd.,Capital Goods,,,14066593,27353280,0.5143,16,2026-12-08
+564,EIDPARRY.NS,E.I.D. Parry (India) Ltd.,Fast Moving Consumer Goods,,,118274,232101,0.5096,16,2026-12-08
+565,WELENT.NS,Welspun Enterprises Ltd.,Construction,,,107704,211672,0.5088,16,2026-12-08
+566,INNOVACAP.NS,Innova Captab Ltd.,Healthcare,,,47448,93647,0.5067,16,2026-12-08
+567,JKCEMENT.NS,J.K. Cement Ltd.,Construction Materials,,,24607,48719,0.5051,16,2026-12-08
+568,PTC.NS,PTC India Ltd.,Power,,,478254,949546,0.5037,16,2026-12-08
+569,AHLUCONT.NS,Ahluwalia Contracts (India) Ltd.,Construction,,,110222,218869,0.5036,16,2026-12-08
+570,ABB.NS,ABB India Ltd.,Capital Goods,,,158128,314209,0.5033,16,2026-12-08
+571,ORCHPHARMA.NS,Orchid Pharma Ltd.,Healthcare,,,89166,177527,0.5023,16,2026-12-08
+572,EIHOTEL.NS,EIH Ltd.,Consumer Services,,,490910,989371,0.4962,16,2026-12-08
+573,RVNL.NS,Rail Vikas Nigam Ltd.,Construction,,,3315176,6691025,0.4955,16,2026-12-08
+574,ITCHOTELS.NS,ITC Hotels Ltd.,Consumer Services,,,6612129,13428976,0.4924,16,2026-12-08
+575,MAXHEALTH.NS,Max Healthcare Institute Ltd.,Healthcare,,,1881372,3827795,0.4915,16,2026-12-08
+576,BALAMINES.NS,Balaji Amines Ltd.,Chemicals,,,93519,190338,0.4913,16,2026-12-08
+577,SUNTV.NS,Sun TV Network Ltd.,Media Entertainment & Publication,,,394164,805007,0.4896,16,2026-12-08
+578,SKIPPER.NS,Skipper Ltd.,Capital Goods,,,233569,478441,0.4882,16,2026-12-08
+579,PRINCEPIPE.NS,Prince Pipes and Fittings Ltd.,Capital Goods,,,141501,290093,0.4878,16,2026-12-08
+580,HUDCO.NS,Housing & Urban Development Corporation Ltd.,Financial Services,,,1444206,2990926,0.4829,16,2026-12-08
+581,APOLLOHOSP.NS,Apollo Hospitals Enterprise Ltd.,Healthcare,,,245727,510326,0.4815,16,2026-12-08
+582,CHENNPETRO.NS,Chennai Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,,,394822,822401,0.4801,16,2026-12-08
+583,TIINDIA.NS,Tube Investments of India Ltd.,Automobile and Auto Components,,,172741,361189,0.4783,16,2026-12-08
+584,MMTC.NS,MMTC Ltd.,Services,,,662490,1390100,0.4766,16,2026-12-08
+585,TIPSMUSIC.NS,Tips Music Ltd.,Media Entertainment & Publication,,,151375,318396,0.4754,16,2026-12-08
+586,NAVA.NS,Nava Ltd.,Power,,,139320,293404,0.4748,16,2026-12-08
+587,RATNAMANI.NS,Ratnamani Metals & Tubes Ltd.,Capital Goods,,,11719,24712,0.4742,16,2026-12-08
+588,ELGIEQUIP.NS,Elgi Equipments Ltd.,Capital Goods,,,124908,263962,0.4732,16,2026-12-08
+589,TITAGARH.NS,Titagarh Rail Systems Ltd.,Capital Goods,,,395531,839088,0.4714,16,2026-12-08
+590,JKLAKSHMI.NS,JK Lakshmi Cement Ltd.,Construction Materials,,,67044,143717,0.4665,16,2026-12-08
+591,APTUS.NS,Aptus Value Housing Finance India Ltd.,Financial Services,,,2071793,4447103,0.4659,16,2026-12-08
+592,SYMPHONY.NS,Symphony Ltd.,Consumer Durables,,,19134,41174,0.4647,16,2026-12-08
+593,THELEELA.NS,Leela Palaces Hotels & Resorts Ltd.,Consumer Services,,,249526,537110,0.4646,16,2026-12-08
+594,GMMPFAUDLR.NS,GMM Pfaudler Ltd.,Capital Goods,,,203865,438750,0.4646,16,2026-12-08
+595,PRESTIGE.NS,Prestige Estates Projects Ltd.,Realty,,,569235,1226313,0.4642,16,2026-12-08
+596,MSTCLTD.NS,MSTC Ltd.,Services,,,187628,404270,0.4641,16,2026-12-08
+597,SAMMAANCAP.NS,Sammaan Capital Ltd.,Financial Services,,,2587989,5602122,0.462,16,2026-12-08
+598,HOMEFIRST.NS,Home First Finance Company India Ltd.,Financial Services,,,98182,212908,0.4611,16,2026-12-08
+599,SUNFLAG.NS,Sunflag Iron & Steel Company Ltd.,Capital Goods,,,83904,183006,0.4585,16,2026-12-08
+600,MAHSEAMLES.NS,Maharashtra Seamless Ltd.,Capital Goods,,,290821,637431,0.4562,16,2026-12-08
+601,CREDITACC.NS,CreditAccess Grameen Ltd.,Financial Services,,,279055,612631,0.4555,16,2026-12-08
+602,ECLERX.NS,eClerx Services Ltd.,Services,,,92456,203287,0.4548,16,2026-12-08
+603,SANOFI.NS,Sanofi India Ltd.,Healthcare,,,6497,14301,0.4543,16,2026-12-08
+604,KFINTECH.NS,Kfin Technologies Ltd.,Financial Services,,,538590,1190712,0.4523,16,2026-12-08
+605,SUPRIYA.NS,Supriya Lifescience Ltd.,Healthcare,,,229152,510006,0.4493,16,2026-12-08
+606,AEGISLOG.NS,Aegis Logistics Ltd.,Oil Gas & Consumable Fuels,,,391546,875281,0.4473,16,2026-12-08
+607,PGHH.NS,Procter & Gamble Hygiene & Health Care Ltd.,Fast Moving Consumer Goods,,,4972,11139,0.4464,16,2026-12-08
+608,CRAFTSMAN.NS,Craftsman Automation Ltd.,Automobile and Auto Components,,,18770,42380,0.4429,16,2026-12-08
+609,FIEMIND.NS,Fiem Industries Ltd,Automobile and Auto Components,,,36705,82974,0.4424,16,2026-12-08
+610,DEEPAKFERT.NS,Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,,,345945,782288,0.4422,16,2026-12-08
+611,TMPV.NS,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,,,6501591,14774478,0.4401,16,2026-12-08
+612,ITC.NS,ITC Ltd.,Fast Moving Consumer Goods,,,9545265,21718801,0.4395,16,2026-12-08
+613,TEGA.NS,Tega Industries Ltd.,Capital Goods,,,71752,163484,0.4389,16,2026-12-08
+614,MEDANTA.NS,Global Health Ltd.,Healthcare,,,139329,318176,0.4379,16,2026-12-08
+615,KIRLPNU.NS,Kirloskar Pneumatic Company Ltd.,Capital Goods,,,59658,136823,0.436,16,2026-12-08
+616,SUNTECK.NS,Sunteck Realty Ltd.,Realty,,,136708,313894,0.4355,16,2026-12-08
+617,GALLANTT.NS,Gallantt Ispat Ltd.,Capital Goods,,,290923,669342,0.4346,16,2026-12-08
+618,KAYNES.NS,Kaynes Technology India Ltd.,Capital Goods,,,980973,2257949,0.4345,16,2026-12-08
+619,KTKBANK.NS,Karnataka Bank Ltd.,Financial Services,,,772917,1781522,0.4339,16,2026-12-08
+620,AADHARHFC.NS,Aadhar Housing Finance Ltd.,Financial Services,,,160245,369809,0.4333,16,2026-12-08
+621,THERMAX.NS,Thermax Ltd.,Capital Goods,,,213471,493292,0.4327,16,2026-12-08
+622,AIIL.NS,Authum Investment & Infrastructure Ltd.,Financial Services,,,31109,72402,0.4297,16,2026-12-08
+623,ROUTE.NS,Route Mobile Ltd.,Telecommunication,,,78772,183525,0.4292,16,2026-12-08
+624,DEVYANI.NS,Devyani International Ltd.,Consumer Services,,,600144,1405847,0.4269,16,2026-12-08
+625,HBLENGINE.NS,HBL Engineering Ltd.,Capital Goods,,,288770,678767,0.4254,16,2026-12-08
+626,NIVABUPA.NS,Niva Bupa Health Insurance Company Ltd.,Financial Services,,,407459,960977,0.424,16,2026-12-08
+627,MRF.NS,MRF Ltd.,Automobile and Auto Components,,,2054,4892,0.4199,16,2026-12-08
+628,CMSINFO.NS,CMS Info Systems Ltd.,Services,,,442843,1064567,0.416,16,2026-12-08
+629,FEDERALBNK.NS,Federal Bank Ltd.,Financial Services,,,3546971,8624710,0.4113,16,2026-12-08
+630,SHRIPISTON.NS,Shriram Pistons & Rings Ltd.,Automobile and Auto Components,,,22023,53589,0.411,16,2026-12-08
+631,HINDZINC.NS,Hindustan Zinc Ltd.,Metals & Mining,,,1891363,4623231,0.4091,16,2026-12-08
+632,WELSPUNLIV.NS,Welspun Living Ltd.,Textiles,,,2621811,6410616,0.409,16,2026-12-08
+633,ONESOURCE.NS,Onesource Specialty Pharma Ltd.,Healthcare,,,116012,284715,0.4075,16,2026-12-08
+634,HONASA.NS,Honasa Consumer Ltd.,Fast Moving Consumer Goods,,,686408,1702015,0.4033,16,2026-12-08
+635,FACT.NS,Fertilisers and Chemicals Travancore Ltd.,Chemicals,,,121566,301514,0.4032,16,2026-12-08
+636,JSL.NS,Jindal Stainless Ltd.,Metals & Mining,,,157989,392287,0.4027,16,2026-12-08
+637,CEMPRO.NS,Cemindia Projects Ltd.,Construction,,,124315,310083,0.4009,16,2026-12-08
+638,COFORGE.NS,Coforge Ltd.,Information Technology,,,2358475,5908960,0.3991,16,2026-12-08
+639,GODIGIT.NS,Go Digit General Insurance Ltd.,Financial Services,,,120674,303914,0.3971,16,2026-12-08
+640,RELIGARE.NS,Religare Enterprises Ltd.,Financial Services,,,306723,774763,0.3959,16,2026-12-08
+641,MGL.NS,Mahanagar Gas Ltd.,Oil Gas & Consumable Fuels,,,59865,151420,0.3954,16,2026-12-08
+642,SAPPHIRE.NS,Sapphire Foods India Ltd.,Consumer Services,,,154658,394269,0.3923,16,2026-12-08
+643,SCHAEFFLER.NS,Schaeffler India Ltd.,Automobile and Auto Components,,,75005,191481,0.3917,16,2026-12-08
+644,SAMHI.NS,Samhi Hotels Ltd.,Consumer Services,,,222662,570743,0.3901,16,2026-12-08
+645,LICI.NS,Life Insurance Corporation of India,Financial Services,,,7273780,18701127,0.3889,16,2026-12-08
+646,COLPAL.NS,Colgate Palmolive (India) Ltd.,Fast Moving Consumer Goods,,,153086,395235,0.3873,16,2026-12-08
+647,GARFIBRES.NS,Garware Technical Fibres Ltd.,Textiles,,,19432,50337,0.386,16,2026-12-08
+648,IEX.NS,Indian Energy Exchange Ltd.,Financial Services,,,2610756,6764245,0.386,16,2026-12-08
+649,SURYAROSNI.NS,Surya Roshni Ltd.,Capital Goods,,,134758,349139,0.386,16,2026-12-08
+650,IMAGICAA.NS,Imagicaaworld Entertainment Ltd.,Consumer Services,,,119575,316344,0.378,16,2026-12-08
+651,ACMESOLAR.NS,ACME Solar Holdings Ltd.,Power,,,364443,968657,0.3762,16,2026-12-08
+652,SOBHA.NS,Sobha Ltd.,Realty,,,83163,221732,0.3751,16,2026-12-08
+653,PAGEIND.NS,Page Industries Ltd.,Textiles,,,15329,41053,0.3734,16,2026-12-08
+654,M&MFIN.NS,Mahindra & Mahindra Financial Services Ltd.,Financial Services,,,982083,2640723,0.3719,16,2026-12-08
+655,ENRIN.NS,Siemens Energy India Ltd.,Capital Goods,,,342857,928684,0.3692,16,2026-12-08
+656,ADANIGREEN.NS,Adani Green Energy Ltd.,Power,,,1789238,4854671,0.3686,16,2026-12-08
+657,IIFL.NS,IIFL Finance Ltd.,Financial Services,,,2828468,7712374,0.3667,16,2026-12-08
+658,EDELWEISS.NS,Edelweiss Financial Services Ltd.,Financial Services,,,1158903,3163246,0.3664,16,2026-12-08
+659,KEC.NS,Kec International Ltd.,Construction,,,949463,2596235,0.3657,16,2026-12-08
+660,OPTIEMUS.NS,Optiemus Infracom Ltd.,Telecommunication,,,94052,261764,0.3593,16,2026-12-08
+661,GLAND.NS,Gland Pharma Ltd.,Healthcare,,,92706,258857,0.3581,16,2026-12-08
+662,NATCOPHARM.NS,NATCO Pharma Ltd.,Healthcare,,,272224,763570,0.3565,16,2026-12-08
+663,ETHOSLTD.NS,Ethos Ltd.,Consumer Durables,,,16395,46074,0.3558,16,2026-12-08
+664,VIJAYA.NS,Vijaya Diagnostic Centre Ltd.,Healthcare,,,99910,282526,0.3536,16,2026-12-08
+665,FIRSTCRY.NS,Brainbees Solutions Ltd.,Consumer Services,,,4863872,13762128,0.3534,16,2026-12-08
+666,ANGELONE.NS,Angel One Ltd.,Financial Services,,,5602138,16161583,0.3466,16,2026-12-08
+667,KIMS.NS,Krishna Institute of Medical Sciences Ltd.,Healthcare,,,146274,423591,0.3453,16,2026-12-08
+668,BIKAJI.NS,Bikaji Foods International Ltd.,Fast Moving Consumer Goods,,,83264,244559,0.3405,16,2026-12-08
+669,VIYASH.NS,Viyash Scientific Ltd.,Healthcare,,,732698,2178730,0.3363,16,2026-12-08
+670,DABUR.NS,Dabur India Ltd.,Fast Moving Consumer Goods,,,1225368,3648628,0.3358,16,2026-12-08
+671,SHAILY.NS,Shaily Engineering Plastics Ltd.,Capital Goods,,,85908,256294,0.3352,16,2026-12-08
+672,HEMIPROP.NS,Hemisphere Properties India Ltd.,Services,,,93061,277662,0.3352,16,2026-12-08
+673,SENCO.NS,Senco Gold Ltd.,Consumer Durables,,,613000,1834880,0.3341,16,2026-12-08
+674,GODREJIND.NS,Godrej Industries Ltd.,Diversified,,,78029,236790,0.3295,16,2026-12-08
+675,TATATECH.NS,Tata Technologies Ltd.,Information Technology,,,485390,1486382,0.3266,16,2026-12-08
+676,THYROCARE.NS,Thyrocare Technologies Ltd.,Healthcare,,,346227,1060941,0.3263,16,2026-12-08
+677,BANCOINDIA.NS,Banco Products (India) Ltd.,Automobile and Auto Components,,,99413,306133,0.3247,16,2026-12-08
+678,GRINFRA.NS,G R Infraprojects Ltd.,Construction,,,22922,71047,0.3226,16,2026-12-08
+679,ACE.NS,Action Construction Equipment Ltd.,Capital Goods,,,164932,518603,0.318,16,2026-12-08
+680,INGERRAND.NS,Ingersoll Rand (India) Ltd.,Capital Goods,,,2964,9368,0.3164,16,2026-12-08
+681,GATEWAY.NS,Gateway Distriparks Ltd.,Services,,,990338,3138083,0.3156,16,2026-12-08
+682,OIL.NS,Oil India Ltd.,Oil Gas & Consumable Fuels,,,588282,1867834,0.315,16,2026-12-08
+683,SHAREINDIA.NS,Share India Securities Ltd.,Financial Services,,,125667,401327,0.3131,16,2026-12-08
+684,AZAD.NS,Azad Engineering Ltd.,Capital Goods,,,299301,957713,0.3125,16,2026-12-08
+685,APLAPOLLO.NS,APL Apollo Tubes Ltd.,Capital Goods,,,3175153,10166090,0.3123,16,2026-12-08
+686,ICIL.NS,Indo Count Industries Ltd.,Textiles,,,422130,1352672,0.3121,16,2026-12-08
+687,PGIL.NS,Pearl Global Industries Ltd.,Textiles,,,85363,273721,0.3119,16,2026-12-08
+688,FSL.NS,Firstsource Solutions Ltd.,Services,,,455508,1468523,0.3102,16,2026-12-08
+689,GODFRYPHLP.NS,Godfrey Phillips India Ltd.,Fast Moving Consumer Goods,,,176976,574806,0.3079,16,2026-12-08
+690,TEJASNET.NS,Tejas Networks Ltd.,Telecommunication,,,936569,3044925,0.3076,16,2026-12-08
+691,RENUKA.NS,Shree Renuka Sugars Ltd.,Fast Moving Consumer Goods,,,8040159,26171192,0.3072,16,2026-12-08
+692,BALRAMCHIN.NS,Balrampur Chini Mills Ltd.,Fast Moving Consumer Goods,,,454833,1482369,0.3068,16,2026-12-08
+693,WHIRLPOOL.NS,Whirlpool of India Ltd.,Consumer Durables,,,67440,220828,0.3054,16,2026-12-08
+694,JSWCEMENT.NS,JSW Cement Ltd.,Construction Materials,,,1807433,5966807,0.3029,16,2026-12-08
+695,INDIAGLYCO.NS,India Glycols Ltd.,Fast Moving Consumer Goods,,,470405,1562570,0.301,16,2026-12-08
+696,EIEL.NS,Enviro Infra Engineers Ltd.,Utilities,,,257449,858100,0.3,16,2026-12-08
+697,DOMS.NS,DOMS Industries Ltd.,Fast Moving Consumer Goods,,,16857,56582,0.2979,16,2026-12-08
+698,ABDL.NS,Allied Blenders and Distillers Ltd.,Fast Moving Consumer Goods,,,262308,893960,0.2934,16,2026-12-08
+699,ICICIPRULI.NS,ICICI Prudential Life Insurance Company Ltd.,Financial Services,472.0,-0.21,453498,1561771,0.2904,16,2026-12-07
+700,AJAXENGG.NS,Ajax Engineering Ltd.,Capital Goods,,,27504,97017,0.2835,16,2026-12-08
+701,TATACOMM.NS,Tata Communications Ltd.,Telecommunication,,,72642,256333,0.2834,16,2026-12-08
+702,EMCURE.NS,Emcure Pharmaceuticals Ltd.,Healthcare,,,214951,767751,0.28,16,2026-12-08
+703,THOMASCOOK.NS,Thomas Cook (India) Ltd.,Consumer Services,,,3956673,14131203,0.28,16,2026-12-08
+704,CERA.NS,Cera Sanitaryware Ltd,Consumer Durables,,,3380,12146,0.2783,16,2026-12-08
+705,SANOFICONR.NS,Sanofi Consumer Healthcare India Ltd.,Healthcare,,,4498,16375,0.2747,16,2026-12-08
+706,KSB.NS,KSB Ltd.,Capital Goods,,,44277,163761,0.2704,16,2026-12-08
+707,CCAVENUE.NS,AvenuesAI Ltd.,Financial Services,,,469027,1745404,0.2687,16,2026-12-08
+708,INDIGOPNTS.NS,Indigo Paints Ltd.,Consumer Durables,,,104281,406375,0.2566,16,2026-12-08
+709,REFEX.NS,Refex Industries Ltd.,Chemicals,,,226517,896379,0.2527,16,2026-12-08
+710,RHIM.NS,RHI MAGNESITA INDIA LTD.,Capital Goods,,,117919,472821,0.2494,16,2026-12-08
+711,AGARWALEYE.NS,Dr. Agarwal's Health Care Ltd.,Healthcare,,,134206,538153,0.2494,16,2026-12-08
+712,POLICYBZR.NS,PB Fintech Ltd.,Financial Services,,,1035833,4266371,0.2428,16,2026-12-08
+713,ARVINDFASN.NS,Arvind Fashions Ltd.,Consumer Services,,,135832,569820,0.2384,16,2026-12-08
+714,GREAVESCOT.NS,Greaves Cotton Ltd.,Capital Goods,,,3148558,13326052,0.2363,16,2026-12-08
+715,TTML.NS,Tata Teleservices (Maharashtra) Ltd.,Telecommunication,,,3152511,13721083,0.2298,16,2026-12-08
+716,ABFRL.NS,Aditya Birla Fashion and Retail Ltd.,Consumer Services,,,1907695,8415208,0.2267,16,2026-12-08
+717,KPIGREEN.NS,KPI Green Energy Ltd.,Power,,,452137,2013416,0.2246,16,2026-12-08
+718,DODLA.NS,Dodla Dairy Ltd.,Fast Moving Consumer Goods,,,71710,326558,0.2196,16,2026-12-08
+719,HAPPSTMNDS.NS,Happiest Minds Technologies Ltd.,Information Technology,,,941042,4310354,0.2183,16,2026-12-08
+720,TIMKEN.NS,Timken India Ltd.,Capital Goods,,,16124,75830,0.2126,16,2026-12-08
+721,PRAJIND.NS,Praj Industries Ltd.,Capital Goods,,,811957,3903773,0.208,16,2026-12-08
+722,MEDPLUS.NS,Medplus Health Services Ltd.,Consumer Services,,,53266,258233,0.2063,16,2026-12-08
+723,PRICOLLTD.NS,Pricol Ltd.,Automobile and Auto Components,,,251003,1254903,0.2,16,2026-12-08
+724,MAHLIFE.NS,Mahindra Lifespace Developers Ltd.,Realty,,,60120,306058,0.1964,16,2026-12-08
+725,IIFLCAPS.NS,IIFL Capital Services Ltd.,Financial Services,,,383638,2048140,0.1873,16,2026-12-08
+726,IREDA.NS,Indian Renewable Energy Development Agency Ltd.,Financial Services,,,3511111,19240299,0.1825,16,2026-12-08
+727,IXIGO.NS,Le Travenues Technology Ltd.,Consumer Services,,,250063,1384337,0.1806,16,2026-12-08
+728,PATELENG.NS,Patel Engineering Ltd.,Construction,,,1359657,8105883,0.1677,16,2026-12-08
+729,BBTC.NS,Bombay Burmah Trading Corporation Ltd.,Fast Moving Consumer Goods,,,15351,92420,0.1661,16,2026-12-08
+730,VESUVIUS.NS,Vesuvius India Ltd.,Capital Goods,,,296734,1862252,0.1593,16,2026-12-08
+731,JISLJALEQS.NS,Jain Irrigation Systems Ltd.,Capital Goods,,,1554332,9987662,0.1556,16,2026-12-08
+732,TEAMLEASE.NS,Teamlease Services Ltd.,Services,,,11148,72848,0.153,16,2026-12-08
+733,SHAKTIPUMP.NS,Shakti Pumps (India) Ltd.,Capital Goods,,,567883,3822958,0.1485,16,2026-12-08
+734,ITI.NS,ITI Ltd.,Telecommunication,,,698381,4848588,0.144,16,2026-12-08
+735,TVSSCS.NS,TVS Supply Chain Solutions Ltd.,Services,,,646299,4666010,0.1385,16,2026-12-08
+736,BELRISE.NS,Belrise Industries Ltd.,Automobile and Auto Components,,,1276799,9467570,0.1349,16,2026-12-08
+737,JWL.NS,Jupiter Wagons Ltd.,Capital Goods,,,1816780,14867167,0.1222,16,2026-12-08
+738,LTFOODS.NS,LT Foods Ltd.,Fast Moving Consumer Goods,,,253329,2338739,0.1083,16,2026-12-08
+739,TECHNOE.NS,Techno Electric & Engineering Company Ltd.,Construction,,,113527,1076205,0.1055,16,2026-12-08
+740,NUVOCO.NS,Nuvoco Vistas Corporation Ltd.,Construction Materials,,,90738,872784,0.104,16,2026-12-08
+741,JINDWORLD.NS,Jindal Worldwide Ltd.,Textiles,,,222552,2144131,0.1038,16,2026-12-08
+742,WAAREERTL.NS,Waaree Renewable Technologies Ltd.,Capital Goods,,,193283,1908561,0.1013,16,2026-12-08
+743,ASHOKA.NS,Ashoka Buildcon Ltd.,Construction,,,441855,4679497,0.0944,16,2026-12-08
+744,V2RETAIL.NS,V2 Retail Ltd.,Consumer Services,,,2902639,32274418,0.0899,16,2026-12-08
+745,EMUDHRA.NS,eMudhra Ltd.,Information Technology,,,30980,412692,0.0751,16,2026-12-08
